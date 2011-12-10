@@ -39,28 +39,30 @@ You need to explicitly export everything that needs to be visible in another fil
 ```coffeescript
 class Todo extends Backbone.Model
 ```
+
 to
 
 ```coffeescript
 class exports.Todo extends Backbone.Model
 ```
 
-If you want to use any object or function from another module you need to require it. For example if the Todo model is used in Todos collection you need to add this piece of code to todos_collection.coffee.
+* If you want to use any object or function from another module you need to require it. For example if the Todo model is used in Todos collection you need to add this piece of code to todos_collection.coffee.
 
 ```coffeescript
 {Todo} = require 'models/todo'
 ```
 
-Stitch also compiles templates. So you have to require them as well.
+* Stitch also compiles templates. So you have to require them as well.
 
-
-homeTemplate = require('templates/home')
+```coffeescript
+homeTemplate = require 'templates/home'
 
 class exports.HomeView extends Backbone.View
   render: ->
     @$(@el).html homeTemplate()
-        
-Cleanup Directory Structure: remove these legacy files/directories
+```
+   
+* Cleanup Directory Structure: remove these legacy files/directories
 
   * brunch/build/web/js/concatenation.js
   * brunch/build/web/js/templates.js
