@@ -36,14 +36,12 @@ You can find them by creating a new brunch app in src/vendor.
 
 You need to explicitly export everything that needs to be visible in another file. For example a Todo Model should change from
 
-        
-
 ```coffeescript
 class Todo extends Backbone.Model
-        
-        to
-        
+```
+to
 
+```coffeescript
 class exports.Todo extends Backbone.Model
 ```
 
