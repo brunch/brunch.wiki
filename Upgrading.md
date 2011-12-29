@@ -1,4 +1,6 @@
-# 0.8+
+# Upgrading brunch
+
+## 0.8+
 
 * Update Vendor. First of all you need upgrade files from brunch/src/vendor:
 
@@ -10,7 +12,7 @@
 * Upgrade to Backbone 0.5.0+: rename Controllers to Routers, refresh to reset and call navigate instead of saveLocation and setLocation. For more details please visit http://documentcloud.github.com/backbone/#Upgrading
 
 
-# 0.7+
+## 0.7+
 
 Since 0.7.0 brunch uses stitch which comes with a CommonJS modules implementation. Therefore developers have to require modules and export variables and functions explicitly. See an upgrade example here: https://github.com/brunch/example-todos/commit/c57ec1a418b8dcf694185b03a254199217972652
 
