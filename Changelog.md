@@ -1,4 +1,6 @@
-# 0.9.0
+# Changelog
+
+## 0.9.0
 
 * New directory structure for brunch applications. Now build directory is generated automatically. You need to put index.html & all assets (images etc.) into app/assets/.
 * New simple & intellectual plugin system that:
