@@ -1,2 +1,2 @@
-[Changelog](Changelog)
-[Upgrading brunch](Upgrading-brunch)
+* [Changelog](Changelog)
+* [Upgrading brunch](Upgrading-brunch)
