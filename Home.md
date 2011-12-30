@@ -1,1 +1,2 @@
-Welcome to the brunch wiki!
+[Changelog](Changelog)
+[Upgrading brunch](Upgrading-brunch)
