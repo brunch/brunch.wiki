@@ -3,6 +3,9 @@ The following is a list of companies and projects using Backbone.js in productio
 
 ## Uber
 Link: http://clients.uber.com/
+
 Company: http://uber.com
+
 Authors:
+
 * Ryan McKillen (@ryonlife)
