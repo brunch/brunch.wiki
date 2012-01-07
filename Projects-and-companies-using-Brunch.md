@@ -28,5 +28,5 @@ Link: https://www.blossom.io
 Authors:
 
 * Allan Berger (@allanberger)
-* Nik Graf (@nikolausgraf)
-* Thomas Schranz (@tosh)
+* Nik Graf (@nikgraf)
+* Thomas Schranz (@__tosh)
