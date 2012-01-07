@@ -9,3 +9,14 @@ Company: http://uber.com
 Authors:
 
 * Ryan McKillen (@ryonlife)
+
+## Nawaran Social Shopping
+Soon to be launched (mid-January)
+
+Link: http://www.nawaran.com/
+
+Company: http://www.emfeld.com
+
+Authors:
+
+* Fauzan Emmerling (@femmerling)
