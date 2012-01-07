@@ -20,3 +20,13 @@ Company: http://www.emfeld.com
 Authors:
 
 * Fauzan Emmerling (@femmerling)
+
+## blossom - Lean Product Development
+
+Link: https://www.blossom.io
+
+Authors:
+
+* Allan Berger (@allanberger)
+* Nik Graf (@nikolausgraf)
+* Thomas Schranz (@tosh)
