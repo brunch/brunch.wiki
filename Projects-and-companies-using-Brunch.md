@@ -1,14 +1,16 @@
 The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js.
 
+Companies sorted in alphabetical order.
 
-## Uber
-Link: http://clients.uber.com/
+## blossom - Lean Product Development
 
-Company: http://uber.com
+Link: https://www.blossom.io
 
 Authors:
 
-* Ryan McKillen (@ryonlife)
+* Allan Berger (@allanberger)
+* Nik Graf (@nikgraf)
+* Thomas Schranz (@__tosh)
 
 ## Nawaran Social Shopping
 Soon to be launched (mid-January)
@@ -21,12 +23,22 @@ Authors:
 
 * Fauzan Emmerling (@femmerling)
 
-## blossom - Lean Product Development
+## Uber
+Link: http://clients.uber.com/
 
-Link: https://www.blossom.io
+Company: http://uber.com
 
 Authors:
 
-* Allan Berger (@allanberger)
-* Nik Graf (@nikgraf)
-* Thomas Schranz (@__tosh)
+* Ryan McKillen (@ryonlife)
+
+## Weggeben
+Soon to be launched (mid-February)
+
+Link: http://weggeben.org/
+
+Repo: http://github.com/master/weggeben
+
+Authors:
+
+* Paul Miller (@paulmillr)
