@@ -12,6 +12,14 @@ Authors:
 * Nik Graf (@nikgraf)
 * Thomas Schranz (@__tosh)
 
+## ChainCal - iPhone productivity app
+
+Link: http://chaincalapp.com
+
+Authors:
+
+* Dan Motzenbecker (@dmotz)
+
 ## Nawaran Social Shopping
 Soon to be launched (mid-January)
 
