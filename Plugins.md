@@ -6,18 +6,19 @@ Feel free to add your plugins.
 
 ### Script languages
 * [JavaScript](https://github.com/brunch/javascript-brunch)
-* [CoffeeScript](https://github.com/brunch/coffeescript-brunch) — unfancy JavaScript.
+* [CoffeeScript](https://github.com/brunch/coffeescript-brunch) ([site](http://coffeescript.org/)) — unfancy JavaScript.
 
 ### Style languages
 * [CSS](https://github.com/brunch/css-brunch)
-* [Stylus](https://github.com/brunch/stylus-brunch) — robust & powerful style lang. Comes with **nib** — library of CSS3 cross-browser mixins.
-* [Sass](https://github.com/brunch/sass-brunch)
+* [Stylus](https://github.com/brunch/stylus-brunch) ([site](http://learnboost.github.com/stylus/)) — robust & powerful style lang. Comes with **nib** — library of CSS3 cross-browser mixins.
+* [Sass](https://github.com/brunch/sass-brunch) ([site](http://sass-lang.com)) — popular in ruby community.
+* [LESS](https://github.com/brunch/less-brunch) ([site](http://lesscss.org)) — dynamic stylesheet language.
 
 ### Templates
 * [Eco](https://github.com/brunch/eco-brunch) — embedded coffeescript templates. Features ERB-like syntax.
-* [Mustache (hogan)](https://github.com/mdp/hoganjs-brunch) — mustache templates are logic-less and supported in many languages.
+* [Mustache (hogan)](https://github.com/mdp/hoganjs-brunch) ([]()) — mustache templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
 * [Jade](https://github.com/brunch/jade-brunch) — haml big brother with much cleaner syntax.
 
 ## Minifiers
-* [UglifyJS (javascript)](https://github.com/brunch/uglify-js-brunch)
-* [CleanCSS (css)](https://github.com/brunch/clean-css-brunch)
+* [UglifyJS](https://github.com/brunch/uglify-js-brunch) ([site](https://github.com/mishoo/UglifyJS)) — popular JavaScript minifier.
+* [CleanCSS](https://github.com/brunch/clean-css-brunch) ([site](https://github.com/GoalSmashers/clean-css)) — CSS minifier.
