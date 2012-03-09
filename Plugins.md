@@ -10,7 +10,7 @@ Feel free to add your plugins.
 
 ### Style languages
 * [CSS](https://github.com/brunch/css-brunch)
-* ★ [Stylus](https://github.com/brunch/stylus-brunch) ([site](http://learnboost.github.com/stylus/)) — robust & powerful style lang. Comes with **nib** — library of CSS3 cross-browser mixins.
+* ★ [Stylus](https://github.com/brunch/stylus-brunch) ([site](http://learnboost.github.com/stylus/)) — robust & powerful style lang. Comes with **nib** — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
 * [Sass](https://github.com/brunch/sass-brunch) ([site](http://sass-lang.com)) — popular in ruby community.
 * [LESS](https://github.com/brunch/less-brunch) ([site](http://lesscss.org)) — dynamic stylesheet language.
 
