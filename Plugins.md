@@ -18,6 +18,7 @@ Feel free to add your plugins.
 * ★ [Eco](https://github.com/brunch/eco-brunch) ([site](https://github.com/sstephenson/eco)) — embedded coffeescript templates. Features ERB-like syntax.
 * [Mustache (hogan)](https://github.com/mdp/hoganjs-brunch) ([site](http://twitter.github.com/hogan.js/)) — mustache templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
 * [Jade](https://github.com/brunch/jade-brunch) ([site](http://jade-lang.com/)) — haml big brother with much cleaner syntax.
+* [Handlebars](https://github.com/brunch/handlebars-brunch) ([site](http://handlebarsjs.com/)) - "semantic templates". Superset of Mustache templates.
 
 ## Minifiers
 * [UglifyJS](https://github.com/brunch/uglify-js-brunch) ([site](https://github.com/mishoo/UglifyJS)) — popular JavaScript minifier.
