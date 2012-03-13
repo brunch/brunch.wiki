@@ -14,6 +14,8 @@ Authors:
 
 ## ChainCal - iPhone productivity app
 
+Deployed with phonegap.
+
 Link: http://chaincalapp.com
 
 Authors:
