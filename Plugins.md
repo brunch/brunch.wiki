@@ -2,6 +2,8 @@
 
 Feel free to add your plugins.
 
+"★" means the plugin is recommended by brunch folks.
+
 ## Compilers
 
 ### Script languages
@@ -21,5 +23,5 @@ Feel free to add your plugins.
 * [Handlebars](https://github.com/brunch/handlebars-brunch) ([site](http://handlebarsjs.com/)) - "semantic templates". Superset of Mustache templates.
 
 ## Minifiers
-* [UglifyJS](https://github.com/brunch/uglify-js-brunch) ([site](https://github.com/mishoo/UglifyJS)) — popular JavaScript minifier.
-* [CleanCSS](https://github.com/brunch/clean-css-brunch) ([site](https://github.com/GoalSmashers/clean-css)) — CSS minifier.
+* ★ [UglifyJS](https://github.com/brunch/uglify-js-brunch) ([site](https://github.com/mishoo/UglifyJS)) — popular JavaScript minifier.
+* ★ [CleanCSS](https://github.com/brunch/clean-css-brunch) ([site](https://github.com/GoalSmashers/clean-css)) — CSS minifier.
