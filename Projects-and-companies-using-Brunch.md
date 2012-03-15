@@ -41,14 +41,3 @@ Company: http://uber.com
 Authors:
 
 * Ryan McKillen (@ryonlife)
-
-## Weggeben
-Soon to be launched (mid-February)
-
-Link: http://weggeben.org/
-
-Repo: http://github.com/master/weggeben
-
-Authors:
-
-* Paul Miller (@paulmillr)
