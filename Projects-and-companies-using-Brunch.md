@@ -1,4 +1,4 @@
-The following is a list of companies and projects using Backbone.js in production. This list does not include applications and sites created for the purpose of teaching or demo-ing Backbone.js.
+The following is a list of companies and projects using brunch in production. This list does not include applications and sites created for the purpose of teaching or demo-ing brunch.
 
 Companies sorted in alphabetical order.
 
