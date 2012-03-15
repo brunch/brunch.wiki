@@ -23,7 +23,7 @@ Authors:
 * Dan Motzenbecker (@dmotz)
 
 ## Nawaran Social Shopping
-Soon to be launched (mid-January)
+Soon to be launched
 
 Link: http://www.nawaran.com/
 
