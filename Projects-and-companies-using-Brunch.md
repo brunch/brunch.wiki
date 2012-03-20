@@ -1,7 +1,5 @@
 The following is a list of companies and projects using brunch in production. This list does not include applications and sites created for the purpose of teaching or demo-ing brunch.
 
-Companies sorted in alphabetical order.
-
 ## blossom - Lean Product Development
 
 Link: https://www.blossom.io
@@ -41,3 +39,9 @@ Company: http://uber.com
 Authors:
 
 * Ryan McKillen (@ryonlife)
+
+## Mobiwi
+
+Link (app store): [Mobiwi](https://play.google.com/store/apps/details?id=com.thoughtsonmobile.mobiwi)
+
+Deployed with phonegap.
