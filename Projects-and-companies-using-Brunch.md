@@ -40,6 +40,15 @@ Authors:
 
 * Ryan McKillen (@ryonlife)
 
+## Vancity Mortgage Infographic
+
+Link: https://www.vancity.com/MortgagesRenos/MortgageSavings/
+
+Authors:
+
+* Jonathan Wiersma (@jonsapproach)
+* Wasserman + Partners Advertising (@WPAdvertising)
+
 ## Mobiwi
 
 Link (app store): [Mobiwi](https://play.google.com/store/apps/details?id=com.thoughtsonmobile.mobiwi)
