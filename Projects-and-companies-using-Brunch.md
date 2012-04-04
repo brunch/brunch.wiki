@@ -40,7 +40,7 @@ Authors:
 
 * Ryan McKillen (@ryonlife)
 
-## Vancity Mortgage Infographic
+## Vancity Mortgage Savings Report
 
 Link: https://www.vancity.com/MortgagesRenos/MortgageSavings/
 
