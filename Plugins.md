@@ -17,7 +17,7 @@ Feel free to add your plugins.
 * [Sass](https://github.com/brunch/sass-brunch) ([site](http://sass-lang.com)) — popular in ruby community.
 * [LESS](https://github.com/brunch/less-brunch) ([site](http://lesscss.org)) — dynamic stylesheet language.
 
-### Templates
+### Pre-compiled templates
 * [Eco](https://github.com/brunch/eco-brunch) ([site](https://github.com/sstephenson/eco)) — embedded coffeescript templates. Features ERB-like syntax.
 * [Mustache (hogan)](https://github.com/mdp/hoganjs-brunch) ([site](http://twitter.github.com/hogan.js/)) — mustache templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
 * [Jade](https://github.com/brunch/jade-brunch) ([site](http://jade-lang.com/)) — haml big brother with much cleaner syntax.
