@@ -1,56 +1,41 @@
-The following is a list of companies and projects using brunch in production. This list does not include applications and sites created for the purpose of teaching or demo-ing brunch.
+The following is a list of companies and projects using brunch in production.
 
-## blossom - Lean Product Development
-
-Link: https://www.blossom.io
-
-Authors:
+## blossom
+[Blossom](https://www.blossom.io) is a lightweight project management tool for lean teams. Backbone.js is heavily used in combination with CoffeeScript to provide a smooth interaction experience. The RESTful backend is built with Flask on Google App Engine. Authors:
 
 * Allan Berger (@allanberger)
 * Nik Graf (@nikgraf)
 * Thomas Schranz (@__tosh)
 
-## ChainCal - iPhone productivity app
+![](http://backbonejs.org/docs/images/blossom.png)
 
-Deployed with phonegap.
-
-Link: http://chaincalapp.com
-
-Authors:
+## ChainCal
+[ChainCal](http://chaincalapp.com) is an iPhone app that helps you to track your daily goals in a minimalist, visual way. The app is written almost entirely in CoffeeScript, Backbone handles the models, collections and views, and persistence is done with a Backbone.sync localStorage adapter. Templates are written in Eco and the app is packaged with Brunch and deployed with Phonegap. Authors:
 
 * Dan Motzenbecker (@dmotz)
 
-## Nawaran Social Shopping
-Soon to be launched
-
-Link: http://www.nawaran.com/
-
-Company: http://www.emfeld.com
-
-Authors:
-
-* Fauzan Emmerling (@femmerling)
+![](http://backbonejs.org/docs/images/chaincal.png)
 
 ## Uber
-Link: http://clients.uber.com/
-
-Company: http://uber.com
-
-Authors:
+[Uber](http://uber.com) is everyone's private driver. Their [clients app](http://clients.uber.com/). Authors:
 
 * Ryan McKillen (@ryonlife)
 
+## Salon.io
+Salon.io provides a space where photographers, artists and designers freely arrange their visual art on virtual walls. Salon.io runs on Rails, but does not use much of the traditional stack, as the entire frontend is designed as a single page web app, using Backbone.js and CoffeeScript.
+
+![](http://backbonejs.org/docs/images/salon.png)
+
 ## Vancity Mortgage Savings Report
-
-Link: https://www.vancity.com/MortgagesRenos/MortgageSavings/
-
-Authors:
+[Vancity Mortgage Savings Report](https://www.vancity.com/MortgagesRenos/MortgageSavings/). Authors:
 
 * Jonathan Wiersma (@jonsapproach)
 * Wasserman + Partners Advertising (@WPAdvertising)
 
 ## Mobiwi
+[Mobiwi](https://play.google.com/store/apps/details?id=com.thoughtsonmobile.mobiwi) is an android app deployed with PhoneGap.
 
-Link (app store): [Mobiwi](https://play.google.com/store/apps/details?id=com.thoughtsonmobile.mobiwi)
+## Nawaran
+[Nawaran](http://www.nawaran.com/) is a social shopping by [emfeld](http://www.emfeld.com). It's going to be launched soon. Authors:
 
-Deployed with phonegap.
+* Fauzan Emmerling (@femmerling)
