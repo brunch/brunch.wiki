@@ -26,6 +26,11 @@ Salon.io provides a space where photographers, artists and designers freely arra
 
 ![](http://backbonejs.org/docs/images/salon.png)
 
+## Snip.it
+[Snip.it](http://snip.it) help you collect your thoughts and your opinions about your favorite topics, and discover others who care about the things you care about.
+
+![](http://f.cl.ly/items/0C1c313T3f1p1L1L0S1k/snipit.png)
+
 ## Vancity Mortgage Savings Report
 [Vancity Mortgage Savings Report](https://www.vancity.com/MortgagesRenos/MortgageSavings/). Authors:
 
