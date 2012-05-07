@@ -19,7 +19,7 @@ The following is a list of companies and projects using brunch in production.
 ## HXLator Project
 [HXLAtor](http://hxlator.appspot.com) is an excel file content converter to Humanitarian eXchange Language (HXL). This tool was created to support information sharing in humanitarian crisis response. This project is supported by UN-OCHA and NASA and won the Judge's favorite apps in its initial creation during the NASA International SpaceApp Challenge 2012 - Jakarta. Authors:
 * Andréas Kündig
-* CJ Hendrix
+* CJ Hendrix (@cj_hendrix)
 * Fauzan Emmerling (@femmerling)
 
 ## Uber
