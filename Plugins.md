@@ -9,7 +9,7 @@ Feel free to add your plugins.
 ### Script languages
 * [JavaScript](https://github.com/brunch/javascript-brunch)
 * ★ [CoffeeScript](https://github.com/brunch/coffee-script-brunch) ([site](http://coffeescript.org/)) — unfancy JavaScript.
-* [IcedCoffeeScript](https://github.com/brunch/iced-coffeescript-brunch) ([site](http://maxtaco.github.com/coffee-script/)) — CoffeeScript with async syntax.
+* [IcedCoffeeScript](https://github.com/brunch/iced-coffee-script-brunch) ([site](http://maxtaco.github.com/coffee-script/)) — CoffeeScript with async syntax.
 * [LiveScript](https://github.com/brunch/LiveScript-brunch) ([site](http://gkz.github.com/LiveScript/)) — more functional and feature rich CoffeeScript.
 * [Roy](https://github.com/brunch/roy-brunch) ([site](http://coffeescript.org/)) — a small functional language that compiles to js.
 
