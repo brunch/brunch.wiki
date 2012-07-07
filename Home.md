@@ -1,1 +1,1 @@
-Wiki home is available at [Pages](_pages).
+Wiki home is available at [Pages](https://github.com/brunch/brunch/wiki/_pages).
