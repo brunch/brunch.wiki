@@ -51,6 +51,12 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>Mediator, advanced structure</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Mediator, advanced structure</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a></td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
