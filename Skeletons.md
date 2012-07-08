@@ -39,10 +39,10 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>Zepto, Stylus responsive grid, Modernizr, Facebook login, slideshow</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Simple coffee</a></td>
+    <td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery</td>
+    <td>Mediator, advanced structure</td>
   </tr>
   <tr>
     <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JS App Skeleton</a></td>
@@ -51,13 +51,13 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>Mediator, advanced structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
+    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Simple coffee</a> (old)</td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>Mediator, advanced structure</td>
+    <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a></td>
+    <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a> (old)</td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
