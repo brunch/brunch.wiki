@@ -51,13 +51,13 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Simple coffee</a> (old)</td>
+    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Simple coffee</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a> (old)</td>
+    <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a></td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
