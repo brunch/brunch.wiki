@@ -68,4 +68,10 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>JavaScript, CSS, Handlebars</td>
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
+    <td>Backbone</td>
+    <td>Coffeescript, Stylus, Handlebars</td>
+    <td>Bootstrap, Express, Socket.io</td>
+  </tr>
 </table>
