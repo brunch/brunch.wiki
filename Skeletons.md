@@ -21,6 +21,12 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, Stylus, LESS, Handlebars</td>
+    <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr -- includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Nami-Doc/brunch-with-chaplin-ls">Brunch with Chaplin and LiveScript</a></td>
     <td>Backbone, Chaplin</td>
     <td>LiveScript, Stylus, Handlebars</td>
