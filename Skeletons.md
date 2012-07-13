@@ -6,13 +6,15 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <th>Title</th>
     <th>Framework</th>
     <th>Languages</th>
-    <th>Additions & description</th>
+    <th>Additions</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td><a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
+    <td>Perfect for big applications</td>
   </tr>
   <tr>
     <td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
