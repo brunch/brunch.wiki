@@ -6,7 +6,7 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <th>Title</th>
     <th>Framework</th>
     <th>Languages</th>
-    <th>Additions</th>
+    <th>Additions & description</th>
   </tr>
   <tr>
     <td><a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
