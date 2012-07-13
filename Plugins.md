@@ -7,25 +7,31 @@ Feel free to add your plugins.
 ## Compilers
 
 ### Script languages
-* [JavaScript](https://github.com/brunch/javascript-brunch)
-* ★ [CoffeeScript](https://github.com/brunch/coffee-script-brunch) ([site](http://coffeescript.org/)) — unfancy JavaScript.
-* [IcedCoffeeScript](https://github.com/brunch/iced-coffee-script-brunch) ([site](http://maxtaco.github.com/coffee-script/)) — CoffeeScript with async syntax.
-* [LiveScript](https://github.com/brunch/LiveScript-brunch) ([site](http://gkz.github.com/LiveScript/)) — more functional and feature rich CoffeeScript.
-* [Roy](https://github.com/brunch/roy-brunch) ([site](http://coffeescript.org/)) — a small functional language that compiles to js.
+* [JavaScript-brunch](https://github.com/brunch/javascript-brunch). Provides JS support out-of-box. Without it, your JS files will be ignored.
+* ★ [CoffeeScript](https://github.com/brunch/coffee-script-brunch). [CoffeeScript](http://coffeescript.org/) is unfancy JavaScript.
+* [IcedCoffeeScript-brunch](https://github.com/brunch/iced-coffee-script-brunch). [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) is a CoffeeScript with async syntax.
+* [LiveScript-brunch](https://github.com/brunch/LiveScript-brunch). [LiveScript](http://gkz.github.com/LiveScript/) is more functional and feature rich CoffeeScript dialect.
+* [Roy-brunch](https://github.com/brunch/roy-brunch). [Roy](http://coffeescript.org/) is a small functional language that compiles to js.
 
 ### Style languages
-* [CSS](https://github.com/brunch/css-brunch)
-* ★ [Stylus](https://github.com/brunch/stylus-brunch) ([site](http://learnboost.github.com/stylus/)) — robust & powerful style lang. Comes with **nib** — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
-* [Sass](https://github.com/brunch/sass-brunch) ([site](http://sass-lang.com)) — popular in ruby community.
-* [LESS](https://github.com/brunch/less-brunch) ([site](http://lesscss.org)) — dynamic stylesheet language.
+* [CSS-brunch](https://github.com/brunch/css-brunch)
+* ★ [Stylus-brunch](https://github.com/brunch/stylus-brunch). [Stylus](http://learnboost.github.com/stylus/) is robust & powerful style lang. Comes with [**nib**](http://visionmedia.github.com/nib/) — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
+* [Sass-brunch](https://github.com/brunch/sass-brunch). [Sass](http://sass-lang.com) is pretty popular in ruby community. Comes with [**compass**](http://compass-style.org) support.
+* [LESS-brunch](https://github.com/brunch/less-brunch). [LESS](http://lesscss.org) is the most popular dynamic stylesheet language.
 
 ### Pre-compiled templates
-* ★ [Handlebars](https://github.com/brunch/handlebars-brunch) ([site](http://handlebarsjs.com/)) - semantic logic-less templates, compatible with Mustache. 
-* [Eco](https://github.com/brunch/eco-brunch) ([site](https://github.com/sstephenson/eco)) — embedded coffeescript templates. Features ERB-like syntax.
-* [Mustache (hogan)](https://github.com/mdp/hoganjs-brunch) ([site](http://twitter.github.com/hogan.js/)) — mustache templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
-* [Jade](https://github.com/brunch/jade-brunch) ([site](http://jade-lang.com/)) — haml big brother with much cleaner syntax.
-* [Dust](https://github.com/sandosh/dustjs-brunch) ([site](http://akdubya.github.com/dustjs/)) - templating engine designed to provide a clean separation between presentation and logic without sacrificing ease of use.
+* ★ [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). ([Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
+* [Eco-brunch](https://github.com/brunch/eco-brunch). ([Eco](https://github.com/sstephenson/eco) is embedded coffeescript templates that features ERB-like syntax.
+* [Mustache (hogan)-brunch](https://github.com/mdp/hoganjs-brunch). [Mustache](http://twitter.github.com/hogan.js/) templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
+* [Jade-brunch](https://github.com/brunch/jade-brunch). [Jade](http://jade-lang.com/) is a haml big brother with much cleaner syntax.
+* [Dust-brunch](https://github.com/sandosh/dustjs-brunch). [Dust](http://akdubya.github.com/dustjs/) is a templating engine designed to provide a clean separation between presentation and logic without sacrificing ease of use.
 
 ## Minifiers
-* ★ [UglifyJS](https://github.com/brunch/uglify-js-brunch) ([site](https://github.com/mishoo/UglifyJS)) — popular JavaScript minifier.
-* ★ [CleanCSS](https://github.com/brunch/clean-css-brunch) ([site](https://github.com/GoalSmashers/clean-css)) — CSS minifier.
+* ★ [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
+* ★ [CleanCSS-brunch](https://github.com/brunch/clean-css-brunch). [CleanCSS](https://github.com/GoalSmashers/clean-css) is CSS minifier.
+
+## Linters
+No linters yet. Create one and become the first author!
+
+## Others
+* [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
