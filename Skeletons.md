@@ -9,6 +9,9 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <th>Description & additions</th>
   </tr>
   <tr>
+    <th colspan="4">Backbone.js-based</th>
+  </tr>
+  <tr>
     <td><a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
@@ -69,15 +72,24 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
+    <td>Backbone</td>
+    <td>Coffeescript, Stylus, Handlebars</td>
+    <td>Bootstrap, Express, Socket.io</td>
+  </tr>
+  <tr>
+    <th colspan="4">Non-backbone.js-based</th>
+  </tr>
+  <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
     <td>Ember</td>
     <td>JavaScript, CSS, Handlebars</td>
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
-    <td>Backbone</td>
-    <td>Coffeescript, Stylus, Handlebars</td>
-    <td>Bootstrap, Express, Socket.io</td>
+    <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
+    <td>Spine</td>
+    <td>CoffeeScript, CSS, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery</td>
   </tr>
 </table>
