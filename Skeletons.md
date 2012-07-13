@@ -88,7 +88,7 @@ Skeleton is an application template that you can initialize with `brunch new <ap
   </tr>
   <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
-    <td><a href="http://spinejs.com>Spine</a></td>
+    <td><a href="http://spinejs.com">Spine</a></td>
     <td>CoffeeScript, CSS, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
