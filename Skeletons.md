@@ -78,6 +78,12 @@ Skeleton is an application template that you can initialize with `brunch new <ap
     <td>Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Sass, Eco</td>
+    <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
