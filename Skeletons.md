@@ -1,5 +1,7 @@
 # Brunch skeletons
-Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. Feel free to add your own skeletons here.
+Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `github://paulmillr/brunch-with-chaplin`.
+
+Feel free to add your own skeletons here.
 
 <table>
   <tr>
