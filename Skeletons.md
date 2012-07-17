@@ -100,4 +100,11 @@ Feel free to add your own skeletons here.
     <td>CoffeeScript, CSS, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
+<tr>
+    <td><a href="https://github.com/markmarijnissen/spine-bootstrap-brunch">Spine with Bootstrap on Brunch</a></td>
+    <td><a href="http://spinejs.com">Spine</a></td>
+    <td>LiveScript, Less, Jade</td>
+    <td>HTML5 Boilerplate, jQuery</td>
+    <td>Bootstrap source code (Less) included for easy changing of appearance. This skeleton will be the foundation of an upcoming mobile app, and will be improved a lot (especially when brunch 1.4 comes out with the more simple generators!)</td>
+  </tr>
 </table>
