@@ -76,8 +76,8 @@ Feel free to add your own skeletons here.
   <tr>
     <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
     <td>Backbone</td>
-    <td>CoffTML5 Boilerplate, jeescript, Stylus, Handlebars</td>
-    <td>Bootstrap, Express, Socket.io</td>
+    <td>Coffeescript, Stylus, Handlebars </td>
+    <td>HTML5 Boilerplate, Twitter Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
     <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
@@ -104,7 +104,7 @@ Feel free to add your own skeletons here.
     <td><a href="https://github.com/markmarijnissen/spine-bootstrap-brunch">Spine with Bootstrap on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
-    <td>Spine+ Bootstrap + jQuery<br/>
+    <td>Twitter Bootstrap, jQuery<br/>
     includes Bootstrap's LESS code;<br/>
     will be improved drastically in next weeks (i.e. end of july 2012) with boilerplate, generators and useful modules/libs</td>
   </tr>
