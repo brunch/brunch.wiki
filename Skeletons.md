@@ -76,7 +76,7 @@ Feel free to add your own skeletons here.
   <tr>
     <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
     <td>Backbone</td>
-    <td>Coffeescript, Stylus, Handlebars</td>
+    <td>CoffTML5 Boilerplate, jeescript, Stylus, Handlebars</td>
     <td>Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
@@ -105,6 +105,7 @@ Feel free to add your own skeletons here.
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
     <td>jQuery<br/>
-    <td>Bootstrap source code (Less) included for easy changing of appearance. This skeleton will be the foundation of an upcoming mobile app, and will be improved a lot (especially when brunch 1.4 comes out with the more simple generators!)</td>
+    includes Bootstrap's LESS code;<br/>
+    will be improved drastically in next weeks (i.e. end of july 2012)</td>
   </tr>
 </table>
