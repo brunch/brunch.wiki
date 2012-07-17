@@ -104,8 +104,8 @@ Feel free to add your own skeletons here.
     <td><a href="https://github.com/markmarijnissen/spine-bootstrap-brunch">Spine with Bootstrap on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
-    <td>jQuery<br/>
+    <td>Spine+ Bootstrap + jQuery<br/>
     includes Bootstrap's LESS code;<br/>
-    will be improved drastically in next weeks (i.e. end of july 2012)</td>
+    will be improved drastically in next weeks (i.e. end of july 2012) with boilerplate, generators and useful modules/libs</td>
   </tr>
 </table>
