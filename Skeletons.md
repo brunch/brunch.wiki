@@ -100,12 +100,18 @@ Feel free to add your own skeletons here.
     <td>CoffeeScript, CSS, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
-<tr>
+  <tr>
     <td><a href="https://github.com/markmarijnissen/spine-bootstrap-brunch">Spine with Bootstrap on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
     <td>Twitter Bootstrap, jQuery<br/>
     includes Bootstrap's LESS code;<br/>
     will be improved drastically in next weeks (i.e. end of july 2012) with boilerplate, generators and useful modules/libs</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
+    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>Coffeescript, Less, Jade</td>
+    <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a></td>
   </tr>
 </table>
