@@ -112,6 +112,6 @@ Feel free to add your own skeletons here.
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>Coffeescript, Less, Jade</td>
-    <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a></td>
+    <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
   </tr>
 </table>
