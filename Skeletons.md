@@ -111,8 +111,8 @@ Feel free to add your own skeletons here.
   <tr>
     <td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
-    <td>CoffeeScript, Spine, eco, LESS</td>
-    <td>Mocha tests run outside of Brunch with no need to build into public/ directory or duplicate test/vendor libraries</td>
+    <td>CoffeeScript, LESS, eco templates</td>
+    <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
