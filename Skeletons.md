@@ -109,6 +109,12 @@ Feel free to add your own skeletons here.
     will be improved drastically in next weeks (i.e. end of july 2012) with boilerplate, generators and useful modules/libs</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
+    <td><a href="http://spinejs.com">Spine</a></td>
+    <td>CoffeeScript, Spine, eco, LESS</td>
+    <td>Mocha tests run outside of Brunch with no need to build into public/ directory or duplicate test/vendor libraries</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>Coffeescript, Less, Jade</td>
