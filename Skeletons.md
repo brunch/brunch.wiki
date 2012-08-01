@@ -86,6 +86,12 @@ Feel free to add your own skeletons here.
     <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
+  </tr>  
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
