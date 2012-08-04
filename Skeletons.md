@@ -14,7 +14,7 @@ Feel free to add your own skeletons here.
     <th colspan="4">Backbone.js-based</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
+    <td>★<a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
     <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
@@ -32,13 +32,13 @@ Feel free to add your own skeletons here.
     <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr -- includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Nami-Doc/brunch-with-chaplin-ls">Brunch with Chaplin and LiveScript</a></td>
+    <td>★<a href="https://github.com/Nami-Doc/brunch-with-chaplin-ls">Brunch with Chaplin and LiveScript</a></td>
     <td>Backbone, Chaplin</td>
     <td>LiveScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
+    <td>★<a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
     <td>Backbone</td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
     <td>Twitter Bootstrap, Mediator</td>
