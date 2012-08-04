@@ -56,6 +56,12 @@ Feel free to add your own skeletons here.
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">CoffeeScript, Sass and Jade</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Sass, Jade</td>
+    <td>Twitter Bootstrap-Sass, jQuery</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JS App Skeleton</a></td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
