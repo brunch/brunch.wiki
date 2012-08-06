@@ -3,7 +3,7 @@ Skeleton is an application template that you can initialize with `brunch new <ap
 
 Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
-★ Cool / constantly updated skeletons will be starred by brunch team.
+★ Great constantly updated skeletons will be starred by brunch team.
 
 <table>
   <tr>
