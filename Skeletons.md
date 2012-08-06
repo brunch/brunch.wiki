@@ -1,7 +1,9 @@
 # Brunch skeletons
-Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `github://paulmillr/brunch-with-chaplin`.
+Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin`.
 
-Feel free to add your own skeletons here.
+Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
+
+★ Cool / long-supported skeletons will be starred by brunch team.
 
 <table>
   <tr>
@@ -56,7 +58,7 @@ Feel free to add your own skeletons here.
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">CoffeeScript, Sass and Jade</a></td>
+    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Sass, Jade</td>
     <td>Twitter Bootstrap-Sass, jQuery</td>
@@ -66,18 +68,6 @@ Feel free to add your own skeletons here.
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Simple coffee</a></td>
-    <td>Backbone</td>
-    <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/brunch/simple-js-skeleton">Simple JS</a></td>
-    <td>Backbone</td>
-    <td>JavaScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
     <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
@@ -92,7 +82,7 @@ Feel free to add your own skeletons here.
     <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
+    <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
