@@ -3,7 +3,7 @@ Skeleton is an application template that you can initialize with `brunch new <ap
 
 Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
-★ Cool / long-supported skeletons will be starred by brunch team.
+★ Cool / constantly updated skeletons will be starred by brunch team.
 
 <table>
   <tr>
@@ -58,7 +58,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with</a></td>
+    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with jade & sass</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Sass, Jade</td>
     <td>Twitter Bootstrap-Sass, jQuery</td>
