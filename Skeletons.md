@@ -91,8 +91,14 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery. The old default skeleton.</td>
-  </tr> 
+    <td>HTML5 Boilerplate, jQuery. It was the default skeleton in brunch 1.1. Unsupported but still working.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/brunch/simple-js-skeleton">Brunch with JS</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery. Unsupported but still working.</td>
+  </tr>
   <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
