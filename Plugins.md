@@ -31,7 +31,7 @@ Feel free to add your plugins.
 * ★ [CleanCSS-brunch](https://github.com/brunch/clean-css-brunch). [CleanCSS](https://github.com/GoalSmashers/clean-css) is CSS minifier.
 
 ## Linters
-No linters yet. Create one and become the first author!
+* ★ [JSHint](https://github.com/brunch/jshint-brunch). [JSHint](http://www.jshint.com/) is a community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions.
 
 ## Others
 * [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
