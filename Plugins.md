@@ -32,7 +32,7 @@ Feel free to add your plugins.
 
 ## Linters
 * ★ [JSHint-brunch](https://github.com/brunch/jshint-brunch). [JSHint](http://www.jshint.com/) is a community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions.
-* [CoffeeLint-brunch](http://github.com/ilkosta/coffeelint-brunch). [CoffeeLint](http://www.coffeelint.org/) is a style checker that helps keep [CoffeeScript](http://coffeescript.org/) code clean and consistent.  
+* [CoffeeLint-brunch](https://github.com/ilkosta/coffeelint-brunch). [CoffeeLint](http://www.coffeelint.org/) is a style checker that helps keep [CoffeeScript](http://coffeescript.org/) code clean and consistent.  
 
 ## Others
 * [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
