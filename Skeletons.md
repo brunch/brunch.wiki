@@ -115,12 +115,11 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/markmarijnissen/spine-bootstrap-brunch">Spine with Bootstrap on Brunch</a></td>
+    <td><a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
-    <td>Twitter Bootstrap, jQuery<br/>
-    includes Bootstrap's LESS code;<br/>
-    will be improved drastically in next weeks (i.e. end of july 2012) with boilerplate, generators and useful modules/libs</td>
+    <td>jQuery<br/>
+    optionally add Twitter Bootstrap (LESS code!) or jQuery Mobile using generators. Also includes an Android Eclipse project using PhoneGap!</td>
   </tr>
   <tr>
     <td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
