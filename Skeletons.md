@@ -139,4 +139,11 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Coffeescript, Less, Jade</td>
     <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in liveScript</a></td>
+    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>LiveScript, sass, bootstrap-sass, Jade</td>
+    <td>Twitter Bootstrap in sass, LiveScript</td>
+  </tr>
+
 </table>
