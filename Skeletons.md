@@ -34,12 +34,6 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/Nami-Doc/brunch-with-chaplin-ls">Brunch with Chaplin and LiveScript</a></td>
-    <td>Backbone, Chaplin</td>
-    <td>LiveScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery</td>
-  </tr>
-  <tr>
     <td>★ <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
     <td>Backbone</td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
