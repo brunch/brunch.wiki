@@ -142,8 +142,8 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   <tr>
     <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in liveScript</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
-    <td>LiveScript, sass, bootstrap-sass, Jade</td>
-    <td>Twitter Bootstrap in sass, LiveScript</td>
+    <td>LiveScript, Sass, Jade</td>
+    <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
 
 </table>
