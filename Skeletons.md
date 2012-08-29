@@ -87,6 +87,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
   </tr>
+  <tr>	
+    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust </a></td>
+    <td>Backbone, backbone-aura</td>
+    <td>CoffeeScript,Bootstrap, less, Dust.js</td>
+    <td>Skelton to create brunch.io project using twitter bootstrap, backbone.js with dust.js templates</td>
+  </tr>
   <tr>
     <td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
     <td>Backbone</td>
