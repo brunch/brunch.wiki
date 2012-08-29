@@ -89,7 +89,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>	
     <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
-    <td>[Aura](https://github.com/addyosmani/aura), Backbone</td>
+    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
     <td>CoffeeScript,Bootstrap, less, Dust.js</td>
     <td>Skelton to create brunch.io project using twitter bootstrap, backbone.js with dust.js templates</td>
   </tr>
