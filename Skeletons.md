@@ -3,7 +3,7 @@ Skeleton is an application template that you can initialize with `brunch new <ap
 
 Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
-★ Great constantly updated skeletons will be starred by brunch team.
+★ Constantly updated skeletons will be starred by brunch team.
 
 <table>
   <tr>
@@ -22,7 +22,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
+    <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, LESS, Handlebars</td>
     <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
@@ -34,7 +34,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
+    <td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
     <td>Backbone</td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
     <td>Twitter Bootstrap, Mediator</td>
@@ -115,7 +115,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
+    <td>★ <a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>LiveScript, Less, Jade</td>
     <td>jQuery<br/>
