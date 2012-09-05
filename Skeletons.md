@@ -34,6 +34,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
+    <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
     <td>Backbone</td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
@@ -74,12 +80,6 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Backbone</td>
     <td>CoffeeScript, Sass, Eco</td>
     <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
-  </tr>
-  <tr>
-    <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
-    <td>Backbone</td>
-    <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
   </tr>
   <tr>	
     <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
