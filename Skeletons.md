@@ -100,6 +100,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, jQuery. Unsupported but still working.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/tUrG0n/brunch-chrunb">Brunch chrunb</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Jade</td>
+    <td>Twitter Bootstrap, jQuery</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
