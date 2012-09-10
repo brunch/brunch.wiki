@@ -37,5 +37,8 @@ Projects with great description and screenshots will be likely featured on the b
 * [Sadly, A brunch that doesn't involve bacon](http://making.snip.it/2012/03/30/giving-backbone-some-backbone/) — description of snip.it’s experience with Brunch.
 * [Adding hogan.js to Brunch](http://making.snip.it/2012/05/06/building-on-brunch/) at snip.it blog.
 
+# Talks
+* [Brunch talk by @jokull](https://speakerdeck.com/u/jokull/p/brunchio)
+
 # Screencasts
 None yet.
