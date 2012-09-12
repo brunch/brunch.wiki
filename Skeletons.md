@@ -145,5 +145,13 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>LiveScript, Sass, Jade</td>
     <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
-
+  <tr>
+    <th colspan="4">Bare (no frameworks)</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
+    <td>—</td>
+    <td>LiveScript, Less</td>
+    <td>Extremely simple skeleton without any frameworks</td>
+  </tr>
 </table>
