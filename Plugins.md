@@ -2,37 +2,35 @@
 
 Feel free to add your plugins.
 
-"★" means the plugin is recommended by brunch folks.
-
 ## Compilers
 
 ### Script languages
 * [JavaScript-brunch](https://github.com/brunch/javascript-brunch). Provides JS support out-of-box. Without it, your JS files will be ignored.
-* ★ [CoffeeScript](https://github.com/brunch/coffee-script-brunch). [CoffeeScript](http://coffeescript.org/) is unfancy JavaScript.
+* [CoffeeScript](https://github.com/brunch/coffee-script-brunch). [CoffeeScript](http://coffeescript.org/) is unfancy JavaScript.
 * [IcedCoffeeScript-brunch](https://github.com/brunch/iced-coffee-script-brunch). [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) is a CoffeeScript with async syntax.
 * [LiveScript-brunch](https://github.com/brunch/LiveScript-brunch). [LiveScript](http://gkz.github.com/LiveScript/) is more functional and feature rich CoffeeScript dialect.
 * [Roy-brunch](https://github.com/brunch/roy-brunch). [Roy](http://roy.brianmckenna.org/) is a small functional language that compiles to js.
 
 ### Style languages
 * [CSS-brunch](https://github.com/brunch/css-brunch)
-* ★ [Stylus-brunch](https://github.com/brunch/stylus-brunch). [Stylus](http://learnboost.github.com/stylus/) is robust & powerful style lang. Comes with [**nib**](http://visionmedia.github.com/nib/) — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
+* [Stylus-brunch](https://github.com/brunch/stylus-brunch). [Stylus](http://learnboost.github.com/stylus/) is robust & powerful style lang. Comes with [**nib**](http://visionmedia.github.com/nib/) — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
 * [Sass-brunch](https://github.com/brunch/sass-brunch). [Sass](http://sass-lang.com) is pretty popular in ruby community. Comes with [**compass**](http://compass-style.org) support.
 * [LESS-brunch](https://github.com/brunch/less-brunch). [LESS](http://lesscss.org) is the most popular dynamic stylesheet language.
 * [Compass Brunch](https://github.com/anthonyshort/compass-brunch) Compiles a project using Compass with support for the configuration file.
 
 ### Pre-compiled templates
-* ★ [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
+* [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
 * [Eco-brunch](https://github.com/brunch/eco-brunch). [Eco](https://github.com/sstephenson/eco) is embedded coffeescript templates that features ERB-like syntax.
 * [Mustache (hogan)-brunch](https://github.com/mdp/hoganjs-brunch). [Mustache](http://twitter.github.com/hogan.js/) templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
 * [Jade-brunch](https://github.com/brunch/jade-brunch). [Jade](http://jade-lang.com/) is a haml big brother with much cleaner syntax.
 * [Dust-brunch](https://github.com/sandosh/dustjs-brunch). [Dust](http://akdubya.github.com/dustjs/) is a templating engine designed to provide a clean separation between presentation and logic without sacrificing ease of use.
 
 ## Minifiers
-* ★ [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
-* ★ [CleanCSS-brunch](https://github.com/brunch/clean-css-brunch). [CleanCSS](https://github.com/GoalSmashers/clean-css) is CSS minifier.
+* [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
+* [CleanCSS-brunch](https://github.com/brunch/clean-css-brunch). [CleanCSS](https://github.com/GoalSmashers/clean-css) is CSS minifier.
 
 ## Linters
-* ★ [JSHint-brunch](https://github.com/brunch/jshint-brunch). [JSHint](http://www.jshint.com/) is a community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions.
+* [JSHint-brunch](https://github.com/brunch/jshint-brunch). [JSHint](http://www.jshint.com/) is a community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions.
 * [CoffeeLint-brunch](https://github.com/ilkosta/coffeelint-brunch). [CoffeeLint](http://www.coffeelint.org/) is a style checker that helps keep [CoffeeScript](http://coffeescript.org/) code clean and consistent.  
 
 ## Others
