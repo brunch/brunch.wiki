@@ -18,6 +18,7 @@ Feel free to add your plugins.
 * ★ [Stylus-brunch](https://github.com/brunch/stylus-brunch). [Stylus](http://learnboost.github.com/stylus/) is robust & powerful style lang. Comes with [**nib**](http://visionmedia.github.com/nib/) — library of CSS3 cross-browser mixins. See [why Stylus is better than LESS / Sass](https://gist.github.com/2005644#gistcomment-89957).
 * [Sass-brunch](https://github.com/brunch/sass-brunch). [Sass](http://sass-lang.com) is pretty popular in ruby community. Comes with [**compass**](http://compass-style.org) support.
 * [LESS-brunch](https://github.com/brunch/less-brunch). [LESS](http://lesscss.org) is the most popular dynamic stylesheet language.
+* [Compass Brunch](https://github.com/anthonyshort/compass-brunch) Compiles a project using Compass with support for the configuration file.
 
 ### Pre-compiled templates
 * ★ [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
