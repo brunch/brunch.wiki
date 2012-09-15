@@ -115,6 +115,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
+    <td><a href="http://emberjs.com">Ember</a></td>
+    <td>CoffeeScript, Sass, Handlebars</td>
+    <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>CoffeeScript, CSS, Handlebars</td>
