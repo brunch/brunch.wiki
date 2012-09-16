@@ -34,4 +34,5 @@ Feel free to add your plugins.
 * [CoffeeLint-brunch](https://github.com/ilkosta/coffeelint-brunch). [CoffeeLint](http://www.coffeelint.org/) is a style checker that helps keep [CoffeeScript](http://coffeescript.org/) code clean and consistent.  
 
 ## Others
+* [Static-jade-brunch](https://github.com/ilkosta/static-jade-brunch) — compiles static asset files to html. With it you can get rid of `index.html` and use `index.jade` instead.
 * [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
