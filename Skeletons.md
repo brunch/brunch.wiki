@@ -163,7 +163,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   <tr>
     <td><a href="https://github.com/monokrome/brunch-with-brunch">Brunch with brunch</a></td>
     <td>—</td>
-    <td></td>
-    <td>As minimal as possible, for building your own stack in.</td>
+    <td>—</td>
+    <td>As minimal as possible for building your own toolchain on top of.</td>
   </tr>
 </table>
