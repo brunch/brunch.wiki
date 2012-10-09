@@ -64,7 +64,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Twitter Bootstrap-Sass, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JS App Skeleton</a></td>
+    <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JavaScript App Skeleton</a></td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
     <td>LiveReload, Backbone.Mediator, Mocha, Advanced Structure</td>
