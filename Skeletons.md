@@ -67,7 +67,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JS App Skeleton</a></td>
     <td>Backbone</td>
     <td>JavaScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
+    <td>LiveReload, Backbone.Mediator, Mocha, Advanced Structure</td>
   </tr>
   <tr>
     <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
