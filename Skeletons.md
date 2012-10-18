@@ -166,4 +166,10 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>—</td>
     <td>As minimal as possible for building your own toolchain on top of.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/monokrome/brunch-for-libs">Brunch for libs</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>A super minimal brunch configuration for building Javascript libraries on top of.</td>
+  </tr>
 </table>
