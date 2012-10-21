@@ -36,3 +36,4 @@ Feel free to add your plugins.
 ## Others
 * [Static-jade-brunch](https://github.com/ilkosta/static-jade-brunch) — compiles static asset files to html. With it you can get rid of `index.html` and use `index.jade` instead.
 * [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
+* [Auto-reload-brunch](https://github.com/brunch/auto-reload-brunch) - Adds automatic browser reloading support to brunch.
