@@ -106,6 +106,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
+    <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
@@ -150,12 +156,6 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>LiveScript, Sass, Jade</td>
     <td>Twitter Bootstrap in Sass, LiveScript</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
-    <td>Backbone, Chaplin</td>
-    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
-    <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
   </tr>
   <tr>
     <th colspan="4">Bare (no frameworks)</th>
