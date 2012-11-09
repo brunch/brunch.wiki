@@ -10,6 +10,7 @@ Feel free to add your plugins.
 * [IcedCoffeeScript-brunch](https://github.com/brunch/iced-coffee-script-brunch). [IcedCoffeeScript](http://maxtaco.github.com/coffee-script/) is a CoffeeScript with async syntax.
 * [LiveScript-brunch](https://github.com/brunch/LiveScript-brunch). [LiveScript](http://gkz.github.com/LiveScript/) is more functional and feature rich CoffeeScript dialect.
 * [Roy-brunch](https://github.com/brunch/roy-brunch). [Roy](http://roy.brianmckenna.org/) is a small functional language that compiles to js.
+* [typescript-brunch](https://github.com/joshheyse/typescript-brunch). [typescript](http://www.typescriptlang.org/) is a typed superset of JavaScript that compiles to plain JavaScript.
 
 ### Style languages
 * [CSS-brunch](https://github.com/brunch/css-brunch)
