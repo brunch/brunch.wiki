@@ -114,8 +114,8 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   <tr>
     <td><a href="https://github.com/KyleAMathews/simple-brunch">Simple Brunch</a></td>
     <td>Backbone</td>
-    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>/[Compass](http://compass-style.org/reference/compass/), Eco</td>
-    <td>Includes some nice typography defaults and [Susy](http://susy.oddbird.net/), a responsive grid system.</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>/<a href="http://compass-style.org">Compass</a>, Eco</td>
+    <td>Includes some nice typography defaults and <a href="http://susy.oddbird.net/">Susy</a>, a responsive grid system.</td>
   </tr>
   <tr>
     <th colspan="4">Non-backbone.js-based</th>
