@@ -112,6 +112,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/KyleAMathews/simple-brunch">Simple Brunch</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>/[Compass](http://compass-style.org/reference/compass/), Eco</td>
+    <td>Includes some nice typography defaults and [Susy](http://susy.oddbird.net/), a responsive grid system.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
