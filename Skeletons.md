@@ -66,7 +66,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   <tr>
     <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JavaScript App Skeleton</a></td>
     <td>Backbone</td>
-    <td>JavaScript, Stylus, Handlebars</td>
+    <td>JavaScript, SASS, Handlebars</td>
     <td>LiveReload, Backbone.Mediator, Mocha, Advanced Structure</td>
   </tr>
   <tr>
