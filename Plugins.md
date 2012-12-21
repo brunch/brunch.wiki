@@ -37,6 +37,7 @@ Feel free to add your plugins.
 
 ## Others
 * [Static-jade-brunch](https://github.com/ilkosta/static-jade-brunch) — compiles static asset files to html. With it you can get rid of `index.html` and use `index.jade` instead.
+* [Static-underscore-brunch](https://github.com/slattery/static-underscore-brunch) — same, but for underscore.js.
 * [Docco-brunch](https://github.com/jcruz2us/docco-brunch) — adds [Docco](http://jashkenas.github.com/docco/) documentation generator for your `app/` directory.
 * [Auto-reload-brunch](https://github.com/brunch/auto-reload-brunch) - Adds automatic browser reloading support to brunch.
 * [Process-env-brunch](https://github.com/mikeedwards/process-env-brunch) - Parses brunch files and replaces the ```_PROCESS_ENV_FOO``` token with the value of ```process.env.FOO```.
