@@ -52,6 +52,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Zepto, Stylus responsive grid, Modernizr, Facebook login, slideshow</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/damassi/Backbone.Create">Brunch for CreateJS Canvas</a></td>
+    <td>Backbone, CreateJS, TweenMax</td>
+    <td>JavaScript, Sass, Handlebars</td>
+    <td>A Backbone.js-based framework for CreateJS canvas projects.  Also included is TweenMax for super fast animation.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
