@@ -124,6 +124,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Includes some nice typography defaults and <a href="http://susy.oddbird.net/">Susy</a>, a responsive grid system.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/smazurov/brunch-marcos">Brunch Marcos</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, <a href="http://learnboost.github.com/stylus/">Stylus</a>/<a href="http://handlebarsjs.com">Handlebars</a></td>
+    <td><a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
