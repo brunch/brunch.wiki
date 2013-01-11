@@ -102,7 +102,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   <tr>
     <td><a href="https://github.com/brunch/simple-js-skeleton">Brunch with JS</a></td>
     <td>Backbone</td>
-    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>JavaScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery. Unsupported but still working.</td>
   </tr>
   <tr>
