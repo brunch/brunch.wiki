@@ -31,6 +31,16 @@ Projects with great description and screenshots will be likely featured on the b
     <td>ChainCal is an iPhone app that helps you to track your daily goals in a minimalist, visual way. The app is written almost entirely in CoffeeScript, Backbone handles the models, collections and views, and persistence is done with a Backbone.sync localStorage adapter. Templates are written in Eco and the app is packaged with Brunch and deployed with Phonegap.</td>
   </tr>
   <tr>
+    <td><a href="http://mutewinter.github.com/why_ember/#/slides">Why Ember?</a></td>
+    <td><img src="http://f.cl.ly/items/0d0y3g0x201u1J463B2x/Why%20Ember.png" alt="Why Ember - Screenshot of the Homepage" /></td>
+    <td>A presentation about Ember.js built with Ember.js. <a href="https://github.com/mutewinter/why_ember/blob/master/config.coffee">Modifies</a> the module wrapper to automatically require files based on their folder. Uses Brunch plugins to pre-compile Handlebars templates, Stylus style sheets, and CoffeeScript.</td>
+  </tr>
+  <tr>
+    <td><a href="http://www.getblimp.com/">Blimp</a></td>
+    <td><img src="http://www.getblimp.com/images/screenshot.png" alt="Blimp" /></td>
+    <td>Do more, manage less. We make project management software to keep your team in sync and focused, so you can get back to work.</td>
+  </tr>
+  <tr>
     <td><a href="https://clients.uber.com/">Uber</a></td>
     <td>—</td>
     <td>Uber is innovative everyone’s private driver. Their clients app is made with brunch.</td>
@@ -44,15 +54,5 @@ Projects with great description and screenshots will be likely featured on the b
     <td><a href="http://https://play.google.com/store/apps/details?id=com.thoughtsonmobile.mobiwi/">Mobiwi</a></td>
     <td>—</td>
     <td>is an android app deployed with PhoneGap.</td>
-  </tr>
-  <tr>
-    <td><a href="http://mutewinter.github.com/why_ember/#/slides">Why Ember?</a></td>
-    <td><img src="http://f.cl.ly/items/0d0y3g0x201u1J463B2x/Why%20Ember.png" alt="Why Ember - Screenshot of the Homepage" /></td>
-    <td>A presentation about Ember.js built with Ember.js. <a href="https://github.com/mutewinter/why_ember/blob/master/config.coffee">Modifies</a> the module wrapper to automatically require files based on their folder. Uses Brunch plugins to pre-compile Handlebars templates, Stylus style sheets, and CoffeeScript.</td>
-  </tr>
-  <tr>
-    <td><a href="http://www.getblimp.com/">Blimp</a></td>
-    <td><img src="http://www.getblimp.com/images/screenshot.png" alt="Blimp" /></td>
-    <td>Do more, manage less. We make project management software to keep your team in sync and focused, so you can get back to work.</td>
   </tr>
 </table>
