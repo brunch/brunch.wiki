@@ -11,6 +11,11 @@ Projects with great description and screenshots will be likely featured on the b
     <th>Details</th>
   </tr>
   <tr>
+    <td><a href="https://delicious.com">Blossom</a></td>
+    <td><img src="http://brunch.io/images/screenshots/delicious.png" alt="Delicious" /></td>
+    <td>A free service designed to be the best place to save what you love on the web, whether it's a video, picture, product, blog post, article or music. We then help you remember and find it later. It’s using [Brunch](http://brunch.io) as application builder and [Chaplin](http://chaplinjs.org) as a framework on top of backbone.js.</td>
+  </tr>
+  <tr>
     <td><a href="https://www.blossom.io">Blossom</a></td>
     <td><img src="http://brunch.io/images/screenshots/blossom.png" alt="Blossom" /></td>
     <td>A lightweight project management tool for lean teams. Backbone.js is heavily used in combination with CoffeeScript to provide a smooth interaction experience. The RESTful backend is built with Flask on Google App Engine.</td>
