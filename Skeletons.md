@@ -136,6 +136,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>No CSS framework included.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade</a></td>
+    <td>Backbone, Express</td>
+    <td>CoffeeScript, Stylus, Jade</td>
+    <td>Based on hipsters, includes custom Express server for easy 1-stop-shop developing. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testing.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
