@@ -130,6 +130,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td><a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
+    <td>Backbone, Chaplin, StickIt</td>
+    <td>LiveScript, Stylus, Jade</td>
+    <td>No CSS framework included.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
@@ -170,7 +176,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in liveScript</a></td>
+    <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>LiveScript, Sass, Jade</td>
     <td>Twitter Bootstrap in Sass, LiveScript</td>
