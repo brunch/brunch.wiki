@@ -188,6 +188,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
+    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>Compass, Sass, Jade, Initializr</td>
+    <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
+  </tr>
+  <tr>
     <th colspan="4">Bare (no frameworks)</th>
   </tr>
   <tr>
