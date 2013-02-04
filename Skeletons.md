@@ -142,6 +142,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Based on hipsters, includes custom Express server for easy 1-stop-shop developing. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testing.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
+    <td>Backbone, Marionette, Twitter Bootstrap</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Based on the template we have been using for our MarionetteJS projects.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
