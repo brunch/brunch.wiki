@@ -55,4 +55,11 @@ Projects with great description and screenshots will be likely featured on the b
     <td>—</td>
     <td>is an android app deployed with PhoneGap.</td>
   </tr>
+  <tr>
+    <td><a href="https://www.cozycloud.cc/">Cozy Cloud</a></td>
+    <td><b>Home, the gate to your cozy world:</b><br /><img src="https://www.cozycloud.cc/media/images/applications/home.png" alt="Cozy Home" width="600"  /><br /><b>Cozy Note, a simple yet powerful note editor:</b><br /><img src="https://www.cozycloud.cc/media/images/applications/notes.png" alt="Cozy Notes" width="600"  /><br /><a href="https://www.cozycloud.cc/apps/">More apps...</a></td>
+    <td>Cozy Cloud is your own private personal cloud. A server you can trust to store your personal data and host web apps. You can host it with us at Cozy or host it at home, it's up to you! <br />
+Cozy cloud aims at using only standard execution environments. For each of them we suggest a coherent set of powerful technologies. Our first available stack runs on NodeJS, Python and Ruby are on the roadmap. <br />
+Brunch made our life much more easy when developing the front-end of our existing apps and we recommend it to <a href="https://www.cozycloud.cc/make/">developers willing to develop apps on Cozy</a>.</td>
+  </tr>
 </table>
