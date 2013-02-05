@@ -32,7 +32,7 @@ Projects with great description and screenshots will be likely featured on the b
   </tr>
   <tr>
     <td><a href="http://mutewinter.github.com/why_ember/#/slides">Why Ember?</a></td>
-    <td><img src="http://f.cl.ly/items/0d0y3g0x201u1J463B2x/Why%20Ember.png" alt="Why Ember - Screenshot of the Homepage" /></td>
+    <td><img src="http://f.cl.ly/items/0d0y3g0x201u1J463B2x/Why%20Ember.png" alt="Why Ember - Screenshot of the Homepage" width="600" /></td>
     <td>A presentation about Ember.js built with Ember.js. <a href="https://github.com/mutewinter/why_ember/blob/master/config.coffee">Modifies</a> the module wrapper to automatically require files based on their folder. Uses Brunch plugins to pre-compile Handlebars templates, Stylus style sheets, and CoffeeScript.</td>
   </tr>
   <tr>
