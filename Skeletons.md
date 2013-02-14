@@ -148,6 +148,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Based on the template we have been using for our MarionetteJS projects.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, LESS, eco</td>
+    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
@@ -220,4 +226,9 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>—</td>
     <td>A super minimal brunch configuration for building Javascript libraries on top of.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/jupl/cordova-brunch">Cordova Brunch</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>Bare skeleton that includes support for building apps using Apache Cordova.</td>
 </table>
