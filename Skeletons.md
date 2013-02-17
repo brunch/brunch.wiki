@@ -154,6 +154,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, Sass, LESS, Handlebars</td>
+    <td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
