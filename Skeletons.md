@@ -212,6 +212,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
+    <td><a href="http://emberjs.com/">Ember</a></td>
+    <td>CoffeeScript, SASS, Handlebars</td>
+    <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
+  </tr>
+  <tr>
     <th colspan="4">Bare (no frameworks)</th>
   </tr>
   <tr>
