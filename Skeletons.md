@@ -218,6 +218,12 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Handlebars</td>
+    <td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
+  </tr>
+  <tr>
     <th colspan="4">Bare (no frameworks)</th>
   </tr>
   <tr>
