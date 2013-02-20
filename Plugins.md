@@ -27,6 +27,7 @@ Feel free to add your plugins.
 * [Jade-brunch](https://github.com/brunch/jade-brunch). [Jade](http://jade-lang.com/) is a haml big brother with much cleaner syntax.
 * [Dust-brunch](https://github.com/sandosh/dustjs-brunch). [Dust](http://akdubya.github.com/dustjs/) is a templating engine designed to provide a clean separation between presentation and logic without sacrificing ease of use.
 * [Jade-angularjs-brunch](https://github.com/GulinSS/jade-angularjs-brunch). Jade to AngularJS module compiler. A la [Grunt-angular-templates](https://npmjs.org/package/grunt-angular-templates) but for Brunch and Jade.
+* [Emblem-brunch](https://github.com/machty/emblem-brunch). [Emblem](http://emblemjs.com/) is a concise, beautiful and compatible templating alteriatvive for handlebars.
 
 ## Minifiers
 * [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
