@@ -3,6 +3,13 @@ Skeleton is an application template that you can initialize with `brunch new <ap
 
 Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
+Categories:
+
+* Backbone.js-based (with framework)
+* Plain backbone.js-based
+* Non backbone.js-based
+* Bare (no libs / frameworks)
+
 ★ Constantly updated skeletons will be starred by brunch team.
 
 <table>
@@ -216,7 +223,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>
     <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
-    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>AngularJS</td>
     <td>LiveScript, Sass, Jade</td>
     <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
