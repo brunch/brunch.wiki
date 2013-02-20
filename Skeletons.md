@@ -1,5 +1,5 @@
 # Brunch skeletons
-Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin`, or shortcut, like `github://paulmillr/brunch-with-chaplin`.
+Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin`.
 
 Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
@@ -178,6 +178,18 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
+    <td><a href="http://emberjs.com/">Ember</a></td>
+    <td>CoffeeScript, SASS, Handlebars</td>
+    <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Handlebars</td>
+    <td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>CoffeeScript, CSS, Handlebars</td>
@@ -215,19 +227,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
-    <td><a href="http://emberjs.com/">Ember</a></td>
-    <td>CoffeeScript, SASS, Handlebars</td>
-    <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
-    <td>Ember</td>
-    <td>CoffeeScript, Handlebars</td>
-    <td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
-  </tr>
-  <tr>
-    <th colspan="4">Bare (no frameworks)</th>
+    <th colspan="4">Bare (no libs / frameworks)</th>
   </tr>
   <tr>
     <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
