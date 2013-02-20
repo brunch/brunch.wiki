@@ -33,12 +33,6 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
-  <tr>  
-    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
-    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
-    <td>CoffeeScript, LESS, Dust.js</td>
-    <td>Twitter Bootstrap based skeleton.</td>
-  </tr>
   <tr>
     <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
     <td>Backbone, Chaplin</td>
@@ -52,16 +46,22 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td>No CSS framework included.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
-    <td>Backbone, Marionette, Twitter Bootstrap</td>
-    <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>Based on the template we have been using for our MarionetteJS projects.</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, LESS, eco</td>
     <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
+    <td>Backbone, <a href="http://marionettejs.com/">Marionette</a></td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Based on the template we have been using for our MarionetteJS projects. Includes Twitter Bootstrap.</td>
+  </tr>
+  <tr>  
+    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
+    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
+    <td>CoffeeScript, LESS, Dust.js</td>
+    <td>Twitter Bootstrap based skeleton.</td>
   </tr>
   <tr>
     <th colspan="4">Plain backbone.js-based</th>
@@ -167,19 +167,19 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
-    <td><a href="http://emberjs.com">Ember</a></td>
+    <td><a href="http://emberjs.com/">Ember</a></td>
     <td>JavaScript, CSS, Handlebars</td>
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
     <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
-    <td><a href="http://emberjs.com">Ember</a></td>
+    <td>Ember</td>
     <td>CoffeeScript, Sass, Handlebars</td>
     <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
   </tr>
   <tr>
     <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
-    <td><a href="http://emberjs.com/">Ember</a></td>
+    <td>Ember</td>
     <td>CoffeeScript, SASS, Handlebars</td>
     <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
   </tr>
@@ -197,14 +197,14 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>
     <td>★ <a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
-    <td><a href="http://spinejs.com">Spine</a></td>
+    <td>Spine</td>
     <td>LiveScript, Less, Jade</td>
     <td>jQuery<br/>
     optionally add Twitter Bootstrap (LESS code!) or jQuery Mobile using generators. Also includes an Android Eclipse project using PhoneGap!</td>
   </tr>
   <tr>
     <td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
-    <td><a href="http://spinejs.com">Spine</a></td>
+    <td>Spine</td>
     <td>CoffeeScript, LESS, eco templates</td>
     <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
@@ -222,7 +222,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>
     <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
-    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>AngularJS</td>
     <td>Compass, Sass, Jade, Initializr</td>
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
