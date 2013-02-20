@@ -41,9 +41,9 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
   </tr>
   <tr>
     <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
-    <td>Backbone, Chaplin, StickIt</td>
+    <td>Backbone, Chaplin</td>
     <td>LiveScript, Stylus, Jade</td>
-    <td>No CSS framework included.</td>
+    <td>Includes <a href="http://nytimes.github.com/backbone.stickit/">Stickit</a> for MVVM-like behavior. No CSS framework included.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
