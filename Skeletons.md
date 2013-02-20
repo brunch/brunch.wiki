@@ -139,7 +139,7 @@ Feel free to add your own skeletons here (new skels should be placed at the bott
     <td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade</a></td>
     <td>Backbone, Express</td>
     <td>CoffeeScript, Stylus, Jade</td>
-    <td>Based on hipsters, includes custom Express server for easy 1-stop-shop developing. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testing.</td>
+    <td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
   </tr>
   <tr>
     <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
