@@ -233,6 +233,12 @@ Categories:
     <td>Compass, Sass, Jade, Initializr</td>
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
+<tr>
+    <td><a href="https://github.com/exlee/brunch-on-asteroids">Brunch On Asteroids</a></td>
+    <td>AngularJS</td>
+    <td>Jade, Sass, CoffeeScript/LiveScript</td>
+    <td>Brunch with Twitter Bootstrap 2.3 extended by Bootswatch themes, Angular.JS, optional LiveScript or CoffeeScript and some extra libraries preconfigured and included such as D3.js, AngularUI, jQuery UI.</t>
+  </tr>
   <tr>
     <th colspan="4">Bare (no libs / frameworks)</th>
   </tr>
