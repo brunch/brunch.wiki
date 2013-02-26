@@ -70,6 +70,12 @@ Categories:
     <td>CoffeeScript, LESS, Dust.js</td>
     <td>Twitter Bootstrap based skeleton.</td>
   </tr>
+  <tr>  
+    <td><a href="https://github.com/monokrome/brunch-with-grits">Brunch with Grits</a></td>
+    <td>Backbone, <a href="https://github.com/marionettejs/backbone.marionette">Marionette</a></td>
+    <td>CoffeeScript, Stylus</td>
+    <td></td>
+  </tr>
   <tr>
     <th colspan="4">Plain backbone.js-based</th>
   </tr>
