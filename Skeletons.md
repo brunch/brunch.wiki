@@ -74,7 +74,7 @@ Categories:
     <td><a href="https://github.com/monokrome/brunch-with-grits">Brunch with Grits</a></td>
     <td>Backbone, <a href="https://github.com/marionettejs/backbone.marionette">Marionette</a></td>
     <td>CoffeeScript, Stylus</td>
-    <td></td>
+    <td>Brunch with CoffeeScript, Stylus, Backbone, Marrionette, and jQuery.</td>
   </tr>
   <tr>
     <th colspan="4">Plain backbone.js-based</th>
