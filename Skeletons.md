@@ -191,6 +191,12 @@ Categories:
     <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/wordofchristian/brunch-with-hampsters">Brunch with Hampsters</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Stylus, <a href="http://emblemjs.com/">Emblem.js</a></td>
+    <td>Also useful for rapid prototyping. Includes html5 boilerplate, Modernizer, and Twitter Bootstrap.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
     <td>Ember</td>
     <td>CoffeeScript, SASS, Handlebars</td>
