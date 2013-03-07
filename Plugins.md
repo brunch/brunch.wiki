@@ -29,7 +29,7 @@ Feel free to add your plugins.
 * [Dust-linkedin-brunch](https://github.com/mgarbacz/dustjs-linkedin-brunch). [Dust(LinkedIn)](http://linkedin.github.com/dustjs/) is a fork of the original [Dust](http://akdubya.github.com/dustjs/). LinkedIn will gradually be extending this library with core feature enhancements, helper functions and bug fixes.
 * [Jade-angularjs-brunch](https://github.com/GulinSS/jade-angularjs-brunch). Jade to AngularJS module compiler. A la [Grunt-angular-templates](https://npmjs.org/package/grunt-angular-templates) but for Brunch and Jade.
 * [Emblem-brunch](https://github.com/machty/emblem-brunch). [Emblem](http://emblemjs.com/) is a concise, beautiful and compatible templating alternative for handlebars.
-* [Markdown-brunch](https://github.com/jupl/markdown-brunch). [Markdown](http://en.wikipedia.org/wiki/Markdown) is a text-to-HTML conversion tool for web writers. Markdown allows you to write using an easy-to-read, easy-to-write plain text format, then convert it to structurally valid XHTML (or HTML).
+* [Markdown-brunch](https://github.com/jupl/markdown-brunch). [Markdown](http://en.wikipedia.org/wiki/Markdown) allows you to write using an easy-to-read, easy-to-write plain text format, then convert it to structurally valid XHTML (or HTML).
 
 ## Minifiers
 * [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
