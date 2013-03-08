@@ -29,6 +29,12 @@ Categories:
     <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/simple10/brunch-of-champions">Brunch of Champions</a></td>
+    <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a>, Bootstrap</td>
+    <td>Brunch with Chaplin + Twitter Bootstrap</td>
+    <td>Actively maintained skeleton with Bootstrap component files.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, LESS, Handlebars</td>
