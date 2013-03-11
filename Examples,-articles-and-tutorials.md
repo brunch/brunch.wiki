@@ -35,6 +35,7 @@ Projects with great description and screenshots will be likely featured on the b
 # Talks
 * [Brunch talk by @jokull](https://speakerdeck.com/u/jokull/p/brunchio)
 * [Getting started with Brunch by @KyleAMathews](http://www.youtube.com/video/AnE6m1Q1520)
+* [Brunch, an HTML5 application assembler by @Dj3bbZ](http://www.rvl.io/djebbz/brunch/)
 
 # Screencasts
 None yet.
