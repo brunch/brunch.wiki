@@ -14,279 +14,273 @@ Categories:
 
 <table>
   <tr>
-	<th>Title</th>
-	<th>Framework</th>
-	<th>Languages</th>
-	<th>Description & additions</th>
+    <th>Title</th>
+    <th>Framework</th>
+    <th>Languages</th>
+    <th>Description & additions</th>
   </tr>
   <tr>
-	<th colspan="4">Backbone.js-based (with framework)</th>
+    <th colspan="4">Backbone.js-based (with framework)</th>
   </tr>
   <tr>
-	<td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
-	<td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a></td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
+    <td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
+    <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a></td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/simple10/brunch-of-champions">Brunch of Champions</a></td>
-	<td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a>, Bootstrap</td>
-	<td>Brunch with Chaplin + Twitter Bootstrap</td>
-	<td>Actively maintained skeleton with Bootstrap component files.</td>
+    <td><a href="https://github.com/simple10/brunch-of-champions">Brunch of Champions</a></td>
+    <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a>, Bootstrap</td>
+    <td>Brunch with Chaplin + Twitter Bootstrap</td>
+    <td>Actively maintained skeleton with Bootstrap component files.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
-	<td>Backbone, Chaplin</td>
-	<td>CoffeeScript, Stylus, LESS, Handlebars</td>
-	<td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
+    <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, Stylus, LESS, Handlebars</td>
+    <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
-	<td>Backbone, Chaplin</td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>HTML5 Boilerplate, Bootstrap, jQuery</td>
+    <td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
-	<td>Backbone, Chaplin</td>
-	<td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
-	<td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
+    <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
+    <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
-	<td>Backbone, Chaplin</td>
-	<td>LiveScript, Stylus, Jade</td>
-	<td>Includes <a href="http://nytimes.github.com/backbone.stickit/">Stickit</a> for MVVM-like behavior. No CSS framework included.</td>
+    <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>LiveScript, Stylus, Jade</td>
+    <td>Includes <a href="http://nytimes.github.com/backbone.stickit/">Stickit</a> for MVVM-like behavior. No CSS framework included.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
-	<td>Backbone, Chaplin</td>
-	<td>CoffeeScript, LESS, eco</td>
-	<td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
+    <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, LESS, eco</td>
+    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
   </tr>
   <tr>
-	<td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
-	<td>Backbone, <a href="http://marionettejs.com/">Marionette</a></td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>Based on the template we have been using for our MarionetteJS projects. Includes Twitter Bootstrap.</td>
+    <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
+    <td>Backbone, <a href="http://marionettejs.com/">Marionette</a></td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Based on the template we have been using for our MarionetteJS projects. Includes Twitter Bootstrap.</td>
   </tr>
   <tr>  
-	<td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
-	<td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
-	<td>CoffeeScript, LESS, Dust.js</td>
-	<td>Twitter Bootstrap based skeleton.</td>
+    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
+    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
+    <td>CoffeeScript, LESS, Dust.js</td>
+    <td>Twitter Bootstrap based skeleton.</td>
   </tr>
   <tr>  
-	<td><a href="https://github.com/monokrome/brunch-with-grits">Brunch with Grits</a></td>
-	<td>Backbone, <a href="https://github.com/marionettejs/backbone.marionette">Marionette</a></td>
-	<td>CoffeeScript, Stylus</td>
-	<td>Brunch with CoffeeScript, Stylus, Backbone, Marrionette, and jQuery.</td>
+    <td><a href="https://github.com/monokrome/brunch-with-grits">Brunch with Grits</a></td>
+    <td>Backbone, <a href="https://github.com/marionettejs/backbone.marionette">Marionette</a></td>
+    <td>CoffeeScript, Stylus</td>
+    <td>Brunch with CoffeeScript, Stylus, Backbone, Marrionette, and jQuery.</td>
   </tr>
   <tr>
-	<th colspan="4">Plain backbone.js-based</th>
+    <th colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
-	<td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
+    <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
-	<td>Backbone</td>
-	<td>JavaScript, Sass, LESS, Handlebars</td>
-	<td>Twitter Bootstrap, Mediator</td>
+    <td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, Sass, LESS, Handlebars</td>
+    <td>Twitter Bootstrap, Mediator</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/jokull/brunch-template">@jokull's skeleton</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>Zepto, Stylus responsive grid, Modernizr, Facebook login, slideshow</td>
+    <td><a href="https://github.com/jokull/brunch-template">@jokull's skeleton</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>Zepto, Stylus responsive grid, Modernizr, Facebook login, slideshow</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/damassi/Backbone.Create">Brunch for CreateJS Canvas</a></td>
-	<td>Backbone, CreateJS, TweenMax</td>
-	<td>JavaScript, Sass, Handlebars</td>
-	<td>A Backbone.js-based framework for CreateJS canvas projects.  Also included is TweenMax for super fast animation.</td>
+    <td><a href="https://github.com/damassi/Backbone.Create">Brunch for CreateJS Canvas</a></td>
+    <td>Backbone, CreateJS, TweenMax</td>
+    <td>JavaScript, Sass, Handlebars</td>
+    <td>A Backbone.js-based framework for CreateJS canvas projects.  Also included is TweenMax for super fast animation.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
+    <td><a href="https://github.com/damassi/Coffeescript-App-Skeleton">CoffeeScript App Skeleton</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with jade & sass</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Sass, Jade</td>
-	<td>Twitter Bootstrap-Sass, jQuery</td>
+    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with jade & sass</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Sass, Jade</td>
+    <td>Twitter Bootstrap-Sass, jQuery</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/damassi/Javascript-App-Skeleton">JavaScript App Skeleton</a></td>
-	<td>Backbone</td>
-	<td>JavaScript, SASS, Handlebars</td>
-	<td>LiveReload, Backbone.Mediator, Mocha, Advanced Structure</td>
+    <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JavaScript App Skeleton</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, SASS, Handlebars</td>
+    <td>LiveReload, Backbone.Mediator, Mocha, Advanced Structure</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
-	<td>Backbone</td>
-	<td>Coffeescript, Stylus, Handlebars </td>
-	<td>HTML5 Boilerplate, Twitter Bootstrap, Express, Socket.io</td>
+    <td><a href="https://github.com/pheuter/brunch-socket-soup">Brunch with SocketSoup</a></td>
+    <td>Backbone</td>
+    <td>Coffeescript, Stylus, Handlebars </td>
+    <td>HTML5 Boilerplate, Twitter Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Sass, Eco</td>
-	<td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
+    <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Sass, Eco</td>
+    <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Stylus, Handlebars</td>
-	<td>HTML5 Boilerplate, jQuery. It was the default skeleton in brunch 1.1. Unsupported but still working.</td>
+    <td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery. It was the default skeleton in brunch 1.1. Unsupported but still working.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/brunch/simple-js-skeleton">Brunch with JS</a></td>
-	<td>Backbone</td>
-	<td>JavaScript, Stylus, Handlebars</td>
-	<td>HTML5 Boilerplate, jQuery. Unsupported but still working.</td>
+    <td><a href="https://github.com/brunch/simple-js-skeleton">Brunch with JS</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery. Unsupported but still working.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/tUrG0n/brunch-chrunb">Brunch chrunb</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, Stylus, Jade</td>
-	<td>Twitter Bootstrap, jQuery</td>
+    <td><a href="https://github.com/tUrG0n/brunch-chrunb">Brunch chrunb</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Stylus, Jade</td>
+    <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/KyleAMathews/simple-brunch">Simple Brunch</a></td>
-	<td>Backbone</td>
-	<td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>/<a href="http://compass-style.org">Compass</a>, Eco</td>
-	<td>Includes some nice typography defaults and <a href="http://susy.oddbird.net/">Susy</a>, a responsive grid system.</td>
+    <td><a href="https://github.com/KyleAMathews/simple-brunch">Simple Brunch</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>/<a href="http://compass-style.org">Compass</a>, Eco</td>
+    <td>Includes some nice typography defaults and <a href="http://susy.oddbird.net/">Susy</a>, a responsive grid system.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/smazurov/brunch-marcos">Brunch Marcos</a></td>
-	<td>Backbone</td>
-	<td>JavaScript, <a href="http://learnboost.github.com/stylus/">Stylus</a>/<a href="http://handlebarsjs.com">Handlebars</a></td>
-	<td><a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps.</td>
+    <td><a href="https://github.com/smazurov/brunch-marcos">Brunch Marcos</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, <a href="http://learnboost.github.com/stylus/">Stylus</a>/<a href="http://handlebarsjs.com">Handlebars</a></td>
+    <td><a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade</a></td>
-	<td>Backbone, Express</td>
-	<td>CoffeeScript, Stylus, Jade</td>
-	<td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
+    <td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade</a></td>
+    <td>Backbone, Express</td>
+    <td>CoffeeScript, Stylus, Jade</td>
+    <td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
-	<td>Backbone</td>
-	<td>JavaScript, Sass, LESS, Handlebars</td>
-	<td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
+    <td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, Sass, LESS, Handlebars</td>
+    <td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
   </tr>
   <tr>
-	<th colspan="4">Non-backbone.js-based</th>
+    <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
-	<td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
-	<td><a href="http://emberjs.com/">Ember</a></td>
-	<td>JavaScript, CSS, Handlebars</td>
-	<td>Twitter Bootstrap, jQuery</td>
+    <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
+    <td><a href="http://emberjs.com/">Ember</a></td>
+    <td>JavaScript, CSS, Handlebars</td>
+    <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
-	<td>Ember</td>
-	<td>CoffeeScript, Sass, Handlebars</td>
-	<td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
+    <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Sass, Handlebars</td>
+    <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/wordofchristian/brunch-with-hampsters">Brunch with Hampsters</a></td>
-	<td>Ember</td>
-	<td>CoffeeScript, Stylus, <a href="http://emblemjs.com/">Emblem.js</a></td>
-	<td>Also useful for rapid prototyping. Includes html5 boilerplate, Modernizer, and Twitter Bootstrap.</td>
+    <td><a href="https://github.com/wordofchristian/brunch-with-hampsters">Brunch with Hampsters</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Stylus, <a href="http://emblemjs.com/">Emblem.js</a></td>
+    <td>Also useful for rapid prototyping. Includes html5 boilerplate, Modernizer, and Twitter Bootstrap.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
-	<td>Ember</td>
-	<td>CoffeeScript, SASS, Handlebars</td>
-	<td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
+    <td><a href="https://github.com/edgycircle/cinder-plate">Cinder Plate</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, SASS, Handlebars</td>
+    <td>CoffeeScript, SASS, Handlebars template pre-compilation, production and development builds with appropriate Ember.js version (debug or production).</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
-	<td>Ember</td>
-	<td>CoffeeScript, Handlebars</td>
-	<td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
+    <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
+    <td>Ember</td>
+    <td>CoffeeScript, Handlebars</td>
+    <td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
   </tr>
   <tr>
-	<td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
-	<td><a href="http://spinejs.com">Spine</a></td>
-	<td>CoffeeScript, CSS, Handlebars</td>
-	<td>HTML5 Boilerplate, jQuery</td>
+    <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
+    <td><a href="http://spinejs.com">Spine</a></td>
+    <td>CoffeeScript, CSS, Handlebars</td>
+    <td>HTML5 Boilerplate, jQuery</td>
   </tr>
   <tr>
-	<td>★ <a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
-	<td>Spine</td>
-	<td>LiveScript, Less, Jade</td>
-	<td>jQuery<br/>
-	optionally add Twitter Bootstrap (LESS code!) or jQuery Mobile using generators. Also includes an Android Eclipse project using PhoneGap!</td>
+    <td>★ <a href="https://github.com/markmarijnissen/spine-livescript-brunch-skeleton">Spine.js with Bootstrap OR jQuery Mobile</a></td>
+    <td>Spine</td>
+    <td>LiveScript, Less, Jade</td>
+    <td>jQuery<br/>
+    optionally add Twitter Bootstrap (LESS code!) or jQuery Mobile using generators. Also includes an Android Eclipse project using PhoneGap!</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
-	<td>Spine</td>
-	<td>CoffeeScript, LESS, eco templates</td>
-	<td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
+    <td><a href="https://github.com/cbosco/coffee-purist-brunch">Coffee purist brunch</a></td>
+    <td>Spine</td>
+    <td>CoffeeScript, LESS, eco templates</td>
+    <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
-	<td><a href="http://angularjs.org">AngularJS</a></td>
-	<td>Coffeescript, Less, Jade</td>
-	<td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
+    <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
+    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>Coffeescript, Less, Jade</td>
+    <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
-	<td>AngularJS</td>
-	<td>LiveScript, Sass, Jade</td>
-	<td>Twitter Bootstrap in Sass, LiveScript</td>
+    <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
+    <td>AngularJS</td>
+    <td>LiveScript, Sass, Jade</td>
+    <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
-	<td>AngularJS</td>
-	<td>Compass, Sass, Jade, Initializr</td>
-	<td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
+    <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
+    <td>AngularJS</td>
+    <td>Compass, Sass, Jade, Initializr</td>
+    <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
-  <tr>
-  	<td><a href="https://github.com/jdmiller82/brunch-at-tiffanys">Brunch At Tiffany's</a></td>
-  	<td>AngularJS</td>
-  	<td>Zepto, LESS, SIML, Mordernizr</td>
-  	<td>Lean and modern</td>
-    </tr>
 <tr>
-	<td><a href="https://github.com/exlee/brunch-on-asteroids">Brunch On Asteroids</a></td>
-	<td>AngularJS</td>
-	<td>Jade, Sass, CoffeeScript/LiveScript</td>
-	<td>Brunch with Twitter Bootstrap 2.3 extended by Bootswatch themes, Angular.JS, optional LiveScript or CoffeeScript and some extra libraries preconfigured and included such as D3.js, AngularUI, jQuery UI.</t>
+    <td><a href="https://github.com/exlee/brunch-on-asteroids">Brunch On Asteroids</a></td>
+    <td>AngularJS</td>
+    <td>Jade, Sass, CoffeeScript/LiveScript</td>
+    <td>Brunch with Twitter Bootstrap 2.3 extended by Bootswatch themes, Angular.JS, optional LiveScript or CoffeeScript and some extra libraries preconfigured and included such as D3.js, AngularUI, jQuery UI.</t>
   </tr>
   <tr>
-	<th colspan="4">Bare (no libs / frameworks)</th>
+    <th colspan="4">Bare (no libs / frameworks)</th>
   </tr>
   <tr>
-	<td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
-	<td>—</td>
-	<td>LiveScript, Less</td>
-	<td>Extremely simple skeleton without any frameworks</td>
+    <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
+    <td>—</td>
+    <td>LiveScript, Less</td>
+    <td>Extremely simple skeleton without any frameworks</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/monokrome/brunch-with-brunch">Brunch with brunch</a></td>
-	<td>—</td>
-	<td>—</td>
-	<td>As minimal as possible for building your own toolchain on top of.</td>
+    <td><a href="https://github.com/monokrome/brunch-with-brunch">Brunch with brunch</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>As minimal as possible for building your own toolchain on top of.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/monokrome/brunch-for-libs">Brunch for libs</a></td>
-	<td>—</td>
-	<td>—</td>
-	<td>A super minimal brunch configuration for building Javascript libraries on top of.</td>
+    <td><a href="https://github.com/monokrome/brunch-for-libs">Brunch for libs</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>A super minimal brunch configuration for building Javascript libraries on top of.</td>
   </tr>
   <tr>
-	<td><a href="https://github.com/jupl/cordova-brunch">Cordova Brunch</a></td>
-	<td>—</td>
-	<td>—</td>
-	<td>Bare skeleton that includes support for building apps using Apache Cordova.</td>
+    <td><a href="https://github.com/jupl/cordova-brunch">Cordova Brunch</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>Bare skeleton that includes support for building apps using Apache Cordova.</td>
 </table>
