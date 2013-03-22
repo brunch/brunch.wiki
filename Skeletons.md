@@ -258,7 +258,7 @@ Categories:
     <td>Brunch with Twitter Bootstrap 2.3 extended by Bootswatch themes, Angular.JS, optional LiveScript or CoffeeScript and some extra libraries preconfigured and included such as D3.js, AngularUI, jQuery UI.</t>
   </tr>
   <tr>
-    <td><a href="https://github.com/jdmiller82/brunch-at-tiffanys">Brunch At Tiffany's</a></td>
+    <td><a href="https://github.com/jdmiller82/cinnamon-toast-brunch">Cinnamon Toast Brunch</a></td>
     <td>AngularJS</td>
     <td>Zepto, LESS, SIML, Mordernizr</td>
     <td>Lean and modern</td>
