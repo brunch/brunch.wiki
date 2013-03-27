@@ -176,7 +176,7 @@ Categories:
     <td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
+    <td>★ <a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
     <td>Backbone</td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
     <td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
