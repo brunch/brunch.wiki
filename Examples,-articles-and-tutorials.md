@@ -23,7 +23,7 @@ Projects with great description and screenshots will be likely featured on the b
     <td>Example app that finds the top hackers of a github repo search.</td>
   </tr>
   <tr>
-    <td><a href="http://dev.gcollazo/ember-bloggr/">Bloggr</td>
+    <td><a href="http://dev.gcollazo.com/ember-bloggr/">Bloggr</td>
     <td><img src="http://i.imgur.com/GpndyKy.png" alt="ember-bloggr"></td>
     <td>Brunch with Ember Reloaded</td>
     <td>Simple demo app based on the <a href="http://www.youtube.com/watch?v=Ga99hMi7wfY">Building an App with Ember.js</a> video by <a href="http://twitter.com/tomdale">Tom Dale</a>.</td>
