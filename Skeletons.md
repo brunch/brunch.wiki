@@ -29,12 +29,6 @@ Categories:
     <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
-    <td>Backbone, Chaplin</td>
-    <td>CoffeeScript, Stylus, LESS, Handlebars</td>
-    <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
-  </tr>
-  <tr>
     <td>★ <a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
@@ -57,6 +51,12 @@ Categories:
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, Stylus, LESS, Handlebars</td>
+    <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
   </tr>
   <tr>
     <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
