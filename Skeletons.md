@@ -29,28 +29,22 @@ Categories:
     <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/simple10/brunch-of-champions">Brunch of Champions</a></td>
-    <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a>, Bootstrap</td>
-    <td>Brunch with Chaplin + Twitter Bootstrap</td>
-    <td>Actively maintained skeleton with Bootstrap component files.</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/DallanQ/brunch-with-chaplin-and-initializr">Brunch with Chaplin and Initializr</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, Stylus, LESS, Handlebars</td>
     <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
-    <td>Backbone, Chaplin</td>
-    <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
+    <td>★ <a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
     <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
+  </tr>
+  <tr>
+    <td>★ <a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, LESS, eco</td>
+    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
@@ -59,10 +53,10 @@ Categories:
     <td>Includes <a href="http://nytimes.github.com/backbone.stickit/">Stickit</a> for MVVM-like behavior. No CSS framework included.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
+    <td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
     <td>Backbone, Chaplin</td>
-    <td>CoffeeScript, LESS, eco</td>
-    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
+    <td>CoffeeScript, Stylus, Handlebars</td>
+    <td>HTML5 Boilerplate, Bootstrap, jQuery</td>
   </tr>
   <tr>
     <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
@@ -71,16 +65,16 @@ Categories:
     <td>Based on the template we have been using for our MarionetteJS projects. Includes Twitter Bootstrap.</td>
   </tr>
   <tr>  
-    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
-    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
-    <td>CoffeeScript, LESS, Dust.js</td>
-    <td>Twitter Bootstrap based skeleton.</td>
-  </tr>
-  <tr>  
     <td><a href="https://github.com/monokrome/brunch-with-grits">Brunch with Grits</a></td>
     <td>Backbone, <a href="https://github.com/marionettejs/backbone.marionette">Marionette</a></td>
     <td>CoffeeScript, Stylus</td>
     <td>Brunch with CoffeeScript, Stylus, Backbone, Marrionette, and jQuery.</td>
+  </tr>
+  <tr>  
+    <td><a href="https://github.com/pkmishra/Dhancha">Brunch with Coffee & Dust</a></td>
+    <td>Backbone, <a href="https://github.com/addyosmani/aura">Aura</a></td>
+    <td>CoffeeScript, LESS, Dust.js</td>
+    <td>Twitter Bootstrap based skeleton.</td>
   </tr>
   <tr>
     <th colspan="4">Plain backbone.js-based</th>
