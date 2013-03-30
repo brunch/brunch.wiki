@@ -188,7 +188,7 @@ Categories:
     <td>★ <a href="https://github.com/gcollazo/brunch-with-ember-reloaded">Brunch with Ember Reloaded</a></td>
     <td><a href="http://emberjs.com/">Ember</a></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery, Auto Reload and Swag.</td>
+    <td>HTML5 Boilerplate, jQuery and Auto Reload</td>
   </tr>
   <tr>
     <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
