@@ -38,7 +38,7 @@ Categories:
     <td>★ <a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, LESS, eco</td>
-    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/chapless">variant with Cordova and FastClick.</a></td>
+    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/chapless-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
@@ -211,8 +211,8 @@ Categories:
   <tr>
     <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
     <td>Ember</td>
-    <td>CoffeeScript, Handlebars</td>
-    <td>Require statements are not need for Ember modules. Unopinionated in styling language. Cake tasks included. There's also a <a href="https://github.com/jupl/cordova-brunch/tree/cinder">variant with Cordova and FastClick.</a></td>
+    <td>CoffeeScript, Handlebars, LESS</td>
+    <td>Clearless, Twitter Bootstrap, Font Awesome. Require statements are not need for Ember modules. Cake tasks included. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
