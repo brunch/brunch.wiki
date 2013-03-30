@@ -191,7 +191,7 @@ Categories:
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/gcollazo/brunch-with-ember-reloaded">Brunch with Ember Reloaded</a></td>
+    <td>★ <a href="https://github.com/gcollazo/brunch-with-ember-reloaded">Brunch with Ember Reloaded</a></td>
     <td><a href="http://emberjs.com/">Ember</a></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery, Auto Reload and Swag.</td>
