@@ -77,6 +77,12 @@ Categories:
     <td>Twitter Bootstrap based skeleton.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/felipesabino/brunch-with-sass-and-jade">Brunch With Sass and Jade</a></td>
+    <td>Backbone, Chaplin</td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, <a href="http://jade-lang.com">Jade</a></td>
+    <td>Just like Brunch with Chaplin, but replaces Stylus with Sass and Handlebars with Jade</td>
+  </tr>
+  <tr>
     <th colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
