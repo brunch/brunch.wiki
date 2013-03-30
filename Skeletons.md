@@ -1,7 +1,7 @@
 # Brunch skeletons
-Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin`.
+Skeleton is an application template that you can initialize with `brunch new <app> --skeleton <address>`. `<address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin` or GitHub short-cut, like `gh:paulmillr/brunch-with-chaplin`.
 
-Feel free to add your own skeletons here (new skels should be placed at the bottom of appropriate framework category). Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
+Feel free to add your own skeletons here. Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
 Categories:
 
@@ -116,12 +116,6 @@ Categories:
     <td>HTML5 Boilerplate, jQuery, Mediator, advanced structure</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Mapvine/brunch-jade-bootstrap-and-coffee">Brunch with jade & sass</a></td>
-    <td>Backbone</td>
-    <td>CoffeeScript, Sass, Jade</td>
-    <td>Twitter Bootstrap-Sass, jQuery</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/damassi/Javascript-App-Skeleton">JavaScript App Skeleton</a></td>
     <td>Backbone</td>
     <td>JavaScript, SASS, Handlebars</td>
@@ -197,7 +191,7 @@ Categories:
     <td>HTML5 Boilerplate, Twitter Bootstrap (Compass), jQuery</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/wordofchristian/brunch-with-hampsters">Brunch with Hampsters</a></td>
+    <td>★ <a href="https://github.com/wordofchristian/brunch-with-hampsters">Brunch with Hampsters</a></td>
     <td>Ember</td>
     <td>CoffeeScript, Stylus, <a href="http://emblemjs.com/">Emblem.js</a></td>
     <td>Also useful for rapid prototyping. Includes html5 boilerplate, Modernizer, and Twitter Bootstrap.</td>
