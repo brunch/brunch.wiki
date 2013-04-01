@@ -1,5 +1,7 @@
 The following is a list of companies and projects using brunch in production.
 
+You can view a list of example open source apps [on separate page](https://github.com/brunch/brunch/wiki/Examples,-articles-and-tutorials).
+
 Feel free to add your own projects here to the bottom of the list.
 
 Projects with great description and screenshots will be likely featured on the brunch.io homepage.
