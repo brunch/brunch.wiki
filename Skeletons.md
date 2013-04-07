@@ -176,6 +176,12 @@ Categories:
     <td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/eriwen/brunch-jade-bootstrap-and-coffee">Brunch with Bootstrap, Sass, and Coffee</a></td>
+    <td>Backbone</td>
+    <td>CoffeeScript, Sass, Jade</td>
+    <td>Twitter Bootstrap, Bootstrap-Sass, Mediator, jQuery</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
