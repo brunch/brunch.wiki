@@ -80,7 +80,7 @@ Categories:
     <td><a href="https://github.com/felipesabino/brunch-with-sass-and-jade">Brunch With Sass and Jade</a></td>
     <td>Backbone, Chaplin</td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, <a href="http://jade-lang.com">Jade</a></td>
-    <td>Brunch with Chaplin, Sass and Jade</td>
+    <td>Brunch with Chaplin, Sass, Jade, jQuery and Underscore</td>
   </tr>
   <tr>
     <th colspan="4">Plain backbone.js-based</th>
