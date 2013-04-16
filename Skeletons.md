@@ -182,6 +182,12 @@ Categories:
     <td>Twitter Bootstrap, Bootstrap-Sass, Mediator, jQuery</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/davidfregoli/brunch-with-underscore-js-less">Brunch with Underscore, LESS and JS</a></td>
+    <td>Backbone</td>
+    <td>Underscore templates, LESS styles, plain JS</td>
+    <td>Minimal Brunch Skeleton with Underscore templates, LESS styels and vanilla JS</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
