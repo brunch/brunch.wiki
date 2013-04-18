@@ -83,6 +83,12 @@ Categories:
     <td>Brunch with Chaplin, Sass, Jade, jQuery and Underscore</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/sandy98/brunch-with-puppets">Brunch with Puppets</a></td>
+    <td>Backbone, MarionetteJS, Twitter Bootstrap</td>
+    <td>CoffeeScript, Stylus</td>
+    <td>MarionetteJS - Twitter Bootstrap based skeleton with expanded, login prepared menu and some other goodies</td>
+  </tr>
+  <tr>
     <th colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
