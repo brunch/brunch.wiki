@@ -194,6 +194,12 @@ Categories:
     <td>Minimal Brunch Skeleton with Underscore templates, LESS styles and vanilla JS</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/askalyuk/brunch-fruits">Brunch with Fruits</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, Handlebars, LESS/SASS</td>
+    <td>Bootstrap, Mocha/Chai. It has example of deployed full-stack application.</td>
+  </tr>
+  <tr>
     <th colspan="4">Non-backbone.js-based</th>
   </tr>
   <tr>
