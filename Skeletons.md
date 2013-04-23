@@ -288,6 +288,12 @@ Categories:
     <td>Lean and modern</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/aheuermann/Ultimate-Omelette-Brunch">Ultimate Omelette Brunch</a></td>
+    <td>AngularJS</td>
+    <td>CoffeeScript, Stylus, Jade</td>
+    <td>CoffeeScript, Stylus, Jade, Bootstrap, <a href="http://mgcrea.github.io/angular-strap/">AngularStrap</a></td>
+  </tr>
+  <tr>
     <th colspan="4">Bare (no libs / frameworks)</th>
   </tr>
   <tr>
