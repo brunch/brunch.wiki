@@ -49,3 +49,4 @@ Feel free to add your plugins.
 * [dependency-brunch](https://github.com/shiwano/dependency-brunch) — Adds `dependOn` option to brunch config.
 * [keyword-brunch](https://github.com/bolasblack/keyword-brunch) - Adds `keyword` option to brunch config, replace the keyword after every time compiled.
 * [sprite-brunch](https://github.com/mllrsohn/sprite-brunch) — Language agnostic sprite generator for brunch 
+* [jspreprocess-brunch](https://github.com/jonuy/jspreprocess-brunch) — Adds C-style preprocessor directive support to JS brunch compilations.
