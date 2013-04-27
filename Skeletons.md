@@ -319,4 +319,11 @@ Categories:
     <td>—</td>
     <td>—</td>
     <td>Bare skeleton that includes support for building apps using Apache Cordova.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/sandy98/brunch-with-wisp">Brunch with Wisp</a></td>
+    <td>—</td>
+    <td><a href="https://github.com/Gozala/wisp">Wisp</a></td>
+    <td>Tiny skeleton meant to be a proof of concept for the use of Wisp, the Clojure-like Lisp dialect with Brunch.</td>
+  </tr>
 </table>
