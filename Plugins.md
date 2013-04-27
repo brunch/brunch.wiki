@@ -12,6 +12,7 @@ Feel free to add your plugins.
 * [Roy-brunch](https://github.com/brunch/roy-brunch). [Roy](http://roy.brianmckenna.org/) is a small functional language that compiles to js.
 * [typescript-brunch](https://github.com/joshheyse/typescript-brunch). [typescript](http://www.typescriptlang.org/) is a typed superset of JavaScript that compiles to plain JavaScript.
 * [jsenv-brunch](https://github.com/rcs/jsenv-brunch). Add support for compiling environment variables into javascript includes. Useful for Heroku and production/development configuration differences.
+* [wisp-brunch](https://github.com/sandy98/wisp-brunch). Adds support for [Wisp](https://github.com/Gozala/wisp), which is a cute Clojure-like Lisp.
 
 ### Style languages
 * [CSS-brunch](https://github.com/brunch/css-brunch)
