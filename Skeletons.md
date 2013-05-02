@@ -326,4 +326,10 @@ Categories:
     <td><a href="https://github.com/Gozala/wisp">Wisp</a></td>
     <td>Tiny skeleton meant to be a proof of concept for the use of Wisp, the Clojure-like Lisp dialect with Brunch.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/GulinSS/brunch-bower-site">Brunch with CoffeeScript, Jade, Less, Bower</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>Minimal skeleton for modern Client-Side development based on stack: CoffeeScript, Jade, Less, Bower.</td>
+  </tr>
 </table>
