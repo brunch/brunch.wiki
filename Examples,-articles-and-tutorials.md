@@ -37,6 +37,7 @@ Projects with great description and screenshots will be likely featured on the b
 * [How to quickly start a single-page application with Node.js](http://gelnior.wordpress.com/2012/04/28/how-to-quickly-start-a-single-page-application-with-node-js/)
 * [Sadly, A brunch that doesn't involve bacon](http://making.snip.it/2012/03/30/giving-backbone-some-backbone/) — description of snip.it’s experience with Brunch.
 * [Adding hogan.js to Brunch](http://making.snip.it/2012/05/06/building-on-brunch/) at snip.it blog.
+* [Developing modern web applications on Windows with Vagrant](http://www.habdas.org/developing-modern-web-applications-on-windows-vagrant/)
 
 # Talks
 * [Brunch talk by @jokull](https://speakerdeck.com/u/jokull/p/brunchio)
