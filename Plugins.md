@@ -23,6 +23,7 @@ Feel free to add your plugins.
 
 ### Pre-compiled templates
 * [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
+* [Ember-handlebars-brunch](https://github.com/bartsqueezy/ember-handlebars-brunch). Adds support for pre-compiling Handlebars templates for specific use within [Ember.js](http://emberjs.com/) applications.
 * [Eco-brunch](https://github.com/brunch/eco-brunch). [Eco](https://github.com/sstephenson/eco) is embedded coffeescript templates that features ERB-like syntax.
 * [Mustache (hogan)-brunch](https://github.com/mdp/hoganjs-brunch). [Mustache](http://twitter.github.com/hogan.js/) templates are logic-less and supported in many languages. Hogan is twitter implementation of mustache.
 * [Jade-brunch](https://github.com/brunch/jade-brunch). [Jade](http://jade-lang.com/) is a haml big brother with much cleaner syntax.
