@@ -270,6 +270,12 @@ Categories:
     <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Nami-Doc/brunch-with-ketchup">Brunch With Ketchup</td>
+    <td>AngularJS</td>
+    <td>LiveScript, Stylus, Jade</td>
+    <td>Includes Express(+resource). Meant for large applications !</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
     <td>AngularJS</td>
     <td>Compass, Sass, Jade, Initializr</td>
