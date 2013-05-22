@@ -7,7 +7,9 @@ Categories:
 
 * Backbone.js-based (with framework)
 * Plain backbone.js-based
-* Non backbone.js-based
+* EmberJS-based
+* SpineJS-based
+* AngularJS-based
 * Bare (no libs / frameworks)
 
 ★ Constantly updated skeletons will be starred by brunch team.
@@ -200,7 +202,7 @@ Categories:
     <td>Bootstrap, Mocha/Chai. It has example of deployed full-stack application.</td>
   </tr>
   <tr>
-    <th colspan="4">Non-backbone.js-based</th>
+    <th colspan="4">EmberJS-based</th>
   </tr>
   <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
@@ -239,6 +241,9 @@ Categories:
     <td>Clearless, Twitter Bootstrap, Font Awesome. Require statements are not need for Ember modules. Cake tasks included. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
+    <th colspan="4">SpineJS-based</th>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
     <td><a href="http://spinejs.com">Spine</a></td>
     <td>CoffeeScript, CSS, Handlebars</td>
@@ -258,6 +263,9 @@ Categories:
     <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
   <tr>
+    <th colspan="4">AngularJS-based</th>
+  </tr>
+  <tr>
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>Coffeescript, Less, Jade</td>
@@ -271,9 +279,9 @@ Categories:
   </tr>
   <tr>
     <td><a href="https://github.com/Nami-Doc/brunch-with-ketchup">Brunch With Ketchup</td>
-    <td>AngularJS</td>
+    <td>AngularJS, Express</td>
     <td>LiveScript, Stylus, Jade</td>
-    <td>Includes Express(+resource). Meant for large applications !</td>
+    <td>Meant for large applications. Includes express-resource.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
