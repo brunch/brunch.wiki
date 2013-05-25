@@ -20,7 +20,6 @@ Feel free to add your plugins.
 * [Sass-brunch](https://github.com/brunch/sass-brunch). [Sass](http://sass-lang.com) is pretty popular in ruby community. Comes with [**compass**](http://compass-style.org) support.
 * [LESS-brunch](https://github.com/brunch/less-brunch). [LESS](http://lesscss.org) is the most popular dynamic stylesheet language.
 * [Compass Brunch](https://github.com/anthonyshort/compass-brunch) Compiles a project using Compass with support for the configuration file.
-* [Bless-brunch](https://github.com/ThomasConner/bless-brunch.git) Blesses css files to help out IE browsers with their restrictions for large css files.
 
 ### Pre-compiled templates
 * [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
@@ -38,6 +37,7 @@ Feel free to add your plugins.
 ## Minifiers
 * [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
 * [CleanCSS-brunch](https://github.com/brunch/clean-css-brunch). [CleanCSS](https://github.com/GoalSmashers/clean-css) is CSS minifier.
+* [Bless-brunch](https://github.com/ThomasConner/bless-brunch.git) Blesses css files to help out IE browsers with their restrictions for large css files.
 
 ## Linters
 * [JSHint-brunch](https://github.com/brunch/jshint-brunch). [JSHint](http://www.jshint.com/) is a community-driven tool to detect errors and potential problems in JavaScript code and to enforce your team's coding conventions.
