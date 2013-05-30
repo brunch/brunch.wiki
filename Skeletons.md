@@ -144,8 +144,8 @@ Categories:
   <tr>
     <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
     <td>Backbone</td>
-    <td>CoffeeScript, Sass, Eco</td>
-    <td>Minimal structure, Nginx/Heroku config, basic Docco generator.</td>
+    <td>CoffeeScript, jQuery, Sass, Eco</td>
+    <td>Minimal structure based on H5BP, testing via Karma/Jasmine, Docs via Docco, deployment via Heroku.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
