@@ -349,7 +349,7 @@ Categories:
   <tr>
     <td><a href="https://github.com/TessaHarmon/brunch-jade-stylus">Brunch with Jade and Stylus</a></td>
     <td>—</td>
-    <td>Jade, Stylus, Nib, Normalize.css</td>
+    <td>Jade, Stylus</td>
     <td>Minimal skeleton based on brunch-with-brunch for jade/stylus lovers.</td>
   </tr>
 </table>
