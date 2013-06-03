@@ -178,6 +178,12 @@ Categories:
     <td><a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/talentriot/brunch-foundation">Brunch Foundation</a></td>
+    <td>Backbone</td>
+    <td>JavaScript, SASS/<a href="http://handlebarsjs.com">Handlebars</a></td>
+    <td>Foundation CSS framework, <a href="http://layoutmanager.org/">LayoutManager</a>, <b>Tests</b>, Sensible structure to write large maintainable apps. Intended for mobile-first</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade</a></td>
     <td>Backbone, Express</td>
     <td>CoffeeScript, Stylus, Jade</td>
