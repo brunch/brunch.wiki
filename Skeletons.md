@@ -310,8 +310,8 @@ Categories:
   <tr>
     <td><a href="https://github.com/aheuermann/Ultimate-Omelette-Brunch">Ultimate Omelette Brunch</a></td>
     <td>AngularJS</td>
-    <td>CoffeeScript, Stylus, Jade</td>
-    <td>CoffeeScript, Stylus, Jade, Bootstrap, <a href="http://mgcrea.github.io/angular-strap/">AngularStrap</a></td>
+    <td>CoffeeScript, Less, Jade</td>
+    <td>CoffeeScript, Less, Jade, Bootstrap, <a href="http://mgcrea.github.io/angular-strap/">AngularStrap</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/clonn/angular-express">Brunch with Angular-Express</a></td>
