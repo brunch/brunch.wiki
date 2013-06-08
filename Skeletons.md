@@ -142,6 +142,12 @@ Categories:
     <td>HTML5 Boilerplate, Twitter Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/clonn/angular-express">Brunch with Angular-Express</a></td>
+    <td>Angular, Express</td>
+    <td>Coffeescript, Stylus, Angular</td>
+    <td>HTML5 Boilerplate, Angular.js, Express</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, jQuery, Sass, Eco</td>
