@@ -142,12 +142,6 @@ Categories:
     <td>HTML5 Boilerplate, Twitter Bootstrap, Express, Socket.io</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/clonn/angular-express">Brunch with Angular-Express</a></td>
-    <td>Angular, Express</td>
-    <td>Coffeescript, Stylus, Angular</td>
-    <td>HTML5 Boilerplate, Angular.js, Express</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
     <td>Backbone</td>
     <td>CoffeeScript, jQuery, Sass, Eco</td>
@@ -318,6 +312,12 @@ Categories:
     <td>AngularJS</td>
     <td>CoffeeScript, Stylus, Jade</td>
     <td>CoffeeScript, Stylus, Jade, Bootstrap, <a href="http://mgcrea.github.io/angular-strap/">AngularStrap</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/clonn/angular-express">Brunch with Angular-Express</a></td>
+    <td>AngularJS, Express</td>
+    <td>Coffeescript, Stylus, Angular, Express</td>
+    <td>HTML5 Boilerplate, Angular.js, Express</td>
   </tr>
   <tr>
     <th colspan="4">Bare (no libs / frameworks)</th>
