@@ -272,6 +272,12 @@ Categories:
     <th colspan="4">AngularJS-based</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/ashleydavis/AngularJS-Skeleton">Simple Brunch with AngularJS</a></td>
+    <td><a href="http://angularjs.org">AngularJS</a></td>
+    <td>AngularJS v1.1.4 and jQuery v2.0.2</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
     <td>Coffeescript, Less, Jade</td>
