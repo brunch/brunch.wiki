@@ -274,8 +274,8 @@ Categories:
   <tr>
     <td><a href="https://github.com/ashleydavis/AngularJS-Skeleton">Simple Brunch with AngularJS</a></td>
     <td><a href="http://angularjs.org">AngularJS</a></td>
-    <td>AngularJS v1.1.4 and jQuery v2.0.2</td>
     <td></td>
+    <td>AngularJS v1.1.4 and jQuery v2.0.2</td>
   </tr>
   <tr>
     <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
