@@ -3,14 +3,14 @@ Skeleton is an application template that you can initialize with `brunch new <ap
 
 Feel free to add your own skeletons here. Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
-Categories:
+**Categories:**
 
-* Backbone.js-based (with framework)
-* Plain backbone.js-based
-* EmberJS-based
-* SpineJS-based
-* AngularJS-based
-* Bare (no libs / frameworks)
+* [Backbone.js-based](#backbone) (with framework)
+* [Plain backbone.js-based](#backbone-plain)
+* [EmberJS-based](#ember)
+* [SpineJS-based](#spine)
+* [AngularJS-based](#angular)
+* [Bare](#bare) (no libs / frameworks)
 
 ★ Constantly updated skeletons will be starred by brunch team.
 
@@ -22,7 +22,7 @@ Categories:
     <th>Description & additions</th>
   </tr>
   <tr>
-    <th colspan="4">Backbone.js-based (with framework)</th>
+    <th id="backbone" colspan="4">Backbone.js-based (with framework)</th>
   </tr>
   <tr>
     <td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
@@ -91,7 +91,7 @@ Categories:
     <td>MarionetteJS - Twitter Bootstrap based skeleton with expanded, login prepared menu and some other goodies</td>
   </tr>
   <tr>
-    <th colspan="4">Plain backbone.js-based</th>
+    <th id="backbone-plain" colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
     <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
@@ -208,7 +208,7 @@ Categories:
     <td>Bootstrap, Mocha/Chai. It has example of deployed full-stack application.</td>
   </tr>
   <tr>
-    <th colspan="4">EmberJS-based</th>
+    <th id="ember" colspan="4">EmberJS-based</th>
   </tr>
   <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
@@ -247,7 +247,7 @@ Categories:
     <td>Clearless, Twitter Bootstrap, Font Awesome. Require statements are not need for Ember modules. Cake tasks included. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
-    <th colspan="4">SpineJS-based</th>
+    <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
@@ -269,7 +269,7 @@ Categories:
     <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
   <tr>
-    <th colspan="4">AngularJS-based</th>
+    <th id="angular" colspan="4">AngularJS-based</th>
   </tr>
   <tr>
     <td><a href="https://github.com/ashleydavis/AngularJS-Skeleton">Simple Brunch with AngularJS</a></td>
@@ -326,7 +326,7 @@ Categories:
     <td>HTML5 Boilerplate, Angular.js, Express</td>
   </tr>
   <tr>
-    <th colspan="4">Bare (no libs / frameworks)</th>
+    <th id="bare" colspan="4">Bare (no libs / frameworks)</th>
   </tr>
   <tr>
     <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
