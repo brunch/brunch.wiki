@@ -329,6 +329,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <th id="bare" colspan="4">Bare (no libs / frameworks)</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/brunch/dead-simple">Dead-simple brunch</a></td>
+    <td>—</td>
+    <td>—</td>
+    <td>Dead-simple brunch skeleton. No opinions, just empty dirs and minimal configs.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
     <td>—</td>
     <td>LiveScript, Less</td>
