@@ -26,9 +26,9 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
   </tr>
   <tr>
     <td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
-    <td>Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a></td>
+    <td><code>gh:paulmillr/brunch-with-chaplin</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery. Perfect for big applications</td>
+    <td>HTML5 Boilerplate, jQuery, Backbone, <a href="https://github.com/chaplinjs/chaplin">Chaplin</a>. Perfect for big applications</td>
   </tr>
   <tr>
     <td>★ <a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
