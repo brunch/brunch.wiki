@@ -17,7 +17,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
 <table>
   <tr>
     <th>Title</th>
-    <th>Framework</th>
+    <th>URL (brunch new -s <url>)</th>
     <th>Languages</th>
     <th>Description & additions</th>
   </tr>
