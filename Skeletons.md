@@ -301,6 +301,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Compass, Sass, Jade, Initializr</td>
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/ocombe/angular-brunch-seed-no-fuss">Angular & Brunch - No fuss</a></td>
+    <td><code>gh:ocombe/angular-brunch-seed-no-fuss</code></td>
+    <td>Compass, Sass, Initializr</td>
+    <td>Built on <a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a> with updated libs and without Jade / Coffeescript</td>
+  </tr>
 <tr>
     <td><a href="https://github.com/exlee/brunch-on-asteroids">Brunch On Asteroids</a></td>
     <td><code>gh:exlee/brunch-on-asteroids</code></td>
