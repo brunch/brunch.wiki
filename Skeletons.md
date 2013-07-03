@@ -298,7 +298,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
   <tr>
     <td><a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a></td>
     <td><code>gh:scoarescoare/angular-brunch-true-north</code></td>
-    <td>Compass, Sass, Jade, Initializr</td>
+    <td>Coffeescript, Compass, Sass, Jade, Initializr</td>
     <td>Built on the amazing <a href="https://github.com/scotch/angular-brunch-seed">Brunch with Angular skeleton</a> with a few tweaks including: Compass, Bootstrap SASS, HTML5BP</td>
   </tr>
   <tr>
