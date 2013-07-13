@@ -323,7 +323,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><a href="https://github.com/aheuermann/Ultimate-Omelette-Brunch">Ultimate Omelette Brunch</a></td>
     <td><code>gh:aheuermann/Ultimate-Omelette-Brunch</code></td>
     <td>CoffeeScript, Less, Jade</td>
-    <td>CoffeeScript, Less, Jade, Bootstrap, <a href="http://mgcrea.github.io/angular-strap/">AngularStrap</a></td>
+    <td>CoffeeScript, Less, Jade, Bootstrap, <a href="http://angular-ui.github.io/bootstrap/">Angular UI-Bootstrap</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/clonn/angular-express">Brunch with Angular-Express</a></td>
