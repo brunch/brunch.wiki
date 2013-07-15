@@ -106,6 +106,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/eliellis/brunch-bacon-pancakes/">Brunch with Bacon Pancakes</a></td>
+    <td><code>gh:eliellis/brunch-bacon-pancakes</code></td>
+    <td>JavaScript, Sass, LESS, Handlebars</td>
+    <td>Created with <a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a> as a base, Brunch with Bacon Pancakes includes Twitter Bootstrap with FontAwesome as style boilerplate.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with eggs and bacon</a></td>
     <td><code>gh:nezoomie/brunch-eggs-and-bacon</code></td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
