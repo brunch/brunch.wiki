@@ -17,7 +17,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
 <table>
   <tr>
     <th>Title</th>
-    <th>URL (<code>brunch new <url></code>)</th>
+    <th>URL (<code>brunch new [url]</code>)</th>
     <th>Languages</th>
     <th>Description & additions</th>
   </tr>
@@ -31,13 +31,13 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Chaplin, Backbone, HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
+    <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
     <td><code>gh:bc-luke/sassy-brunch</code></td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
     <td>Just like Brunch with Chaplin, but replaces Stylus with Sass</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
+    <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
     <td><code>gh:jupl/chapless-brunch</code></td>
     <td>CoffeeScript, LESS, eco</td>
     <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/chapless-brunch/tree/cordova">variant with Cordova.</a></td>
