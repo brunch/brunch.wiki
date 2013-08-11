@@ -12,8 +12,6 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
 * [AngularJS-based](#angular)
 * [Bare](#bare) (no libs / frameworks)
 
-★ Constantly updated skeletons will be starred by brunch team.
-
 <table>
   <tr>
     <th>Title</th>
@@ -94,13 +92,13 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <th id="backbone-plain" colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
+    <td><a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
     <td><code>gh:elving/brunch-with-hipsters</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
+    <td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
     <td><code>gh:Anaphase/brunch-banana-pancakes</code></td>
     <td>JavaScript, Sass, LESS, Handlebars</td>
     <td>Twitter Bootstrap, Mediator. Essentially the same as <a href="https://github.com/nezoomie/brunch-eggs-and-bacon">Brunch with Eggs and Bacon</a>, but constantly updated to the latest library versions.</td>
@@ -223,7 +221,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Twitter Bootstrap, jQuery</td>
   </tr>
   <tr>
-    <td>★ <a href="https://github.com/gcollazo/brunch-with-ember-reloaded">Brunch with Ember Reloaded</a></td>
+    <td><a href="https://github.com/gcollazo/brunch-with-ember-reloaded">Brunch with Ember Reloaded</a></td>
     <td><code>gh:gcollazo/brunch-with-ember-reloaded</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
     <td>HTML5 Boilerplate, jQuery and Auto Reload</td>
@@ -284,7 +282,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>AngularJS v1.1.4 and jQuery v2.0.2</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
+    <td>★ <a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><code>gh:scotch/angular-brunch-seed</code></td>
     <td>Coffeescript, Less, Jade</td>
     <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
