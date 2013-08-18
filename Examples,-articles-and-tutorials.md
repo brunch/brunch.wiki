@@ -28,6 +28,12 @@ Projects with great description and screenshots will be likely featured on the b
     <td>Brunch with Ember Reloaded</td>
     <td>Simple demo app based on the <a href="http://www.youtube.com/watch?v=Ga99hMi7wfY">Building an App with Ember.js</a> video by <a href="http://twitter.com/tomdale">Tom Dale</a>.</td>
   </tr>
+  <tr>
+    <td><a href="http://lab.habdas.org">Hopstop</td>
+    <td><img src="https://f.cloud.github.com/assets/440298/983199/47d5cf20-0847-11e3-89bf-d36f3cd0b844.png" alt="Hopstop application screenshot"></td>
+    <td>Brunch with Chaplin, Bower and Bootstrap 3</td>
+    <td>Search the Untappd API for info on your favorite craft beer.</td>
+  </tr>
 </table>
 
 # Articles / tutorials
