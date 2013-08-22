@@ -29,6 +29,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Chaplin, Backbone, HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/stefanvermaas/brunch-with-sass">Brunch with SASS</a></td>
+    <td><code>gh:stefanvermaas/brunch-with-sass</code></td>
+    <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
+    <td>Brunch with SASS provides a working Brunch with Chaplin skeleton with SASS enabled instead of Stylus</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/bc-luke/sassy-brunch">Sassy Brunch</a></td>
     <td><code>gh:bc-luke/sassy-brunch</code></td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
