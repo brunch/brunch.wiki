@@ -64,4 +64,9 @@ Projects with great description and screenshots will be likely featured on the b
 Cozy cloud aims at using only standard execution environments. For each of them we suggest a coherent set of powerful technologies. Our first available stack runs on NodeJS, Python and Ruby are on the roadmap. <br />
 Brunch made our life much more easy when developing the front-end of our existing apps and we recommend it to <a href="https://www.cozycloud.cc/make/">developers willing to develop apps on Cozy</a>.</td>
   </tr>
+  <tr>
+    <td><a href="http://use.mazemap.com/">MazeMap</a></td>
+    <td><img src="http://s16.postimg.org/cn7q9jkhh/brunch_wiki_screenshot_big.png" alt="Cozy Home" width="600"  /></td>
+    <td><b>MazeMap - a simple tool for indoor navigation:</b><br />MazeMap is an indoor navigation utility that works in the browser on desktop and mobile devices. Customers with big indoor areas can provide MazeMap as a service to their visitors who can then use the MazeMap application to find their way around with a-to-b indoor paths, and viewing their own position inside a building where GPS signals don't work. Searching for any room also works beautifully. Check out the <a href="http://www.mazemap.com">Official MazeMap website</a> or test the application at <a href="http://use.mazemap.com">use.mazemap.com</a></td>
+  </tr>
 </table>
