@@ -101,7 +101,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
     <td><code>gh:elving/brunch-with-hipsters</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
-    <td>Swag, Modernizr, Lodash, Backbone-Mediator, Font Awesome, Brunch Auto-Reload, HTML5 Boilerplate</td>
+    <td>Swag, Lodash, Font Awesome, Normalize.css, HTML5 Boilerplate CSS Helpers, Brunch Auto-Reload, coffeelint-brunch and imageoptmizer-brunch. Works with Bower, includes generators and testing with Karma-Runner.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/Anaphase/brunch-banana-pancakes">Brunch with Banana Pancakes</a></td>
