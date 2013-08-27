@@ -233,6 +233,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>HTML5 Boilerplate, jQuery and Auto Reload</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/huafu/brunch-with-ember-and-bootstrap">Brunch with Ember and Bootstrap</a></td>
+    <td><code>gh:huafu/brunch-with-ember-and-bootstrap</code></td>
+    <td>CoffeeScript, Ember, Ember data, Stylus and Handlebars</td>
+    <td>HTML5 Boilerplate, Twitter Bootstrap (Stylus version), jQuery and Auto Reload</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
     <td><code>gh:ksnyde/brunch-with-ember-sideloaded</code></td>
     <td>Javascript, LESS, Handlebars</td>
