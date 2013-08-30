@@ -312,6 +312,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Twitter Bootstrap in Sass, LiveScript</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/thomdixon/brunch-chicken-and-waffles">Brunch with chicken and waffles</a></td>
+    <td><code>gh:thomdixon/brunch-chicken-and-waffles</code></td>
+    <td>CoffeeScript</td>
+    <td>Angular, AngularUI, and Bootstrap 3</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Nami-Doc/brunch-with-ketchup">Brunch With Ketchup</td>
     <td><code>gh:Nami-Doc/brunch-with-ketchup</code></td>
     <td>LiveScript, Stylus, Jade</td>
