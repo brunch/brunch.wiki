@@ -52,6 +52,7 @@ Feel free to add your plugins.
 * [imageoptmizer-brunch](https://github.com/steffenmllr/imageoptmizer-brunch) — Optimize PNG and JPG images on --optimize. It either uses jpegtran and optipng or node-smushit 
 * [dependency-brunch](https://github.com/shiwano/dependency-brunch) — Adds `dependOn` option to brunch config.
 * [keyword-brunch](https://github.com/bolasblack/keyword-brunch) - Adds `keyword` option to brunch config, replace the keyword after every time compiled.
+* [keyword-brunch](https://github.com/huafu/keyword-brunch) - An updated version of `keyword-brunch`, faster, more flexible and available in the npm repository.
 * [sprite-brunch](https://github.com/mllrsohn/sprite-brunch) — Language agnostic sprite generator for brunch 
 * [jspreprocess-brunch](https://github.com/jonuy/jspreprocess-brunch) — Adds C-style preprocessor directive support to JS brunch compilations.
 * [groundskeeper-brunch](https://github.com/aliel/groundskeeper-brunch) - Clean javascript files (remove console.log ect...) using [groundskeeper](https://github.com/Couto/groundskeeper).
