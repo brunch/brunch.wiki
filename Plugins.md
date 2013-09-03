@@ -33,6 +33,7 @@ Feel free to add your plugins.
 * [Emblem-brunch](https://github.com/machty/emblem-brunch). [Emblem](http://emblemjs.com/) is a concise, beautiful and compatible templating alternative for handlebars.
 * [Markdown-brunch](https://github.com/jupl/markdown-brunch). [Markdown](http://en.wikipedia.org/wiki/Markdown) allows you to write using an easy-to-read, easy-to-write plain text format, then convert it to structurally valid XHTML (or HTML).
 * [Swig-brunch](https://github.com/wmdmark/swig-brunch). [Swig](http://paularmstrong.github.io/swig/) is a Django-like templating engine for node.js and the browser.
+* [Ractive-brunch](https://github.com/obmarg/ractive-brunch). [RactiveJS](http://www.ractivejs.org/) is a client side templating and DOM binding engine.
 
 ## Minifiers
 * [UglifyJS-brunch](https://github.com/brunch/uglify-js-brunch). [UglifyJS](https://github.com/mishoo/UglifyJS) is a popular JavaScript minifier.
