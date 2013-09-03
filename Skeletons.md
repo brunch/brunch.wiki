@@ -269,6 +269,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Clearless, Twitter Bootstrap, Font Awesome. Require statements are not need for Ember modules. Cake tasks included. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/abronte/brunch-on-fire">Brunch on fire</a></td>
+    <td><code>gh:abronte/brunch-on-fire</code></td>
+    <td>CoffeeScript, SASS, Handlebars</td>
+    <td>Straightforward ember bundle. Includes jQuery and tests are setup using mocha + chai.</td>
+  </tr>
+  <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
