@@ -218,6 +218,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Bootstrap, Mocha/Chai. It has example of deployed full-stack application.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/EnosFeedler/brunch-dutch-baby">Brunch Dutch Baby</a></td>
+    <td><code>gh:EnosFeedler/brunch-dutch-baby</code></td>
+    <td>Coffeescript, Stylus, Jade</td>
+    <td>Backbone.js 1.0, Bootstrap 3.0.</td>
+  </tr>
+  <tr>
     <th id="ember" colspan="4">EmberJS-based</th>
   </tr>
   <tr>
