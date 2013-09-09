@@ -39,8 +39,8 @@ Projects with great description and screenshots will be likely featured on the b
   </tr>
   <tr>
     <td><a href="http://www.getblimp.com/">Blimp</a></td>
-    <td><img src="http://www.getblimp.com/images/screenshot.png" alt="Blimp" /></td>
-    <td>Do more, manage less. We make project management software to keep your team in sync and focused, so you can get back to work.</td>
+    <td><img src="http://i.imgur.com/0EJuuvX.png" alt="Blimp" /></td>
+    <td>Super easy to use and beautiful project management software for people who want to DO more and manage less.</td>
   </tr>
   <tr>
     <td><a href="https://clients.uber.com/">Uber</a></td>
