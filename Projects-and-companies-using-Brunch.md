@@ -72,6 +72,9 @@ Brunch made our life much more easy when developing the front-end of our existin
   <tr>
     <td><a href="http://www.dogkr.com">Dogkr</a></td>
     <td><a href="http://www.dogkr.com"><img src="http://cdn.dogkr.com/static/images/home_shot.jpg" alt="Dogkr" /></a></td>
-    <td><a href="http://www.dogkr.com">Dogkr</a> is an online logger to record all your beloved dogs’ life moments, even tiny instants became timeless memories.</td>
+    <td>
+      <p><a href="http://www.dogkr.com">Dogkr</a> is an online logger to record all your beloved dogs’ life moments, even tiny instants became timeless memories.</p>
+      <p>Brunch.js, along with Chaplin.js, is the major framework used in Dogkr's front-end. It helped us increase development productivity dramatically. Brunch.js made the whole project retain at manageable scale while the project size and complexity goes up wildly.</p>
+    </td>
   </tr>
 </table>
