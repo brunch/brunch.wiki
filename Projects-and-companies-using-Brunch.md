@@ -69,4 +69,9 @@ Brunch made our life much more easy when developing the front-end of our existin
     <td><a href="http://use.mazemap.com/"><img src="http://s16.postimg.org/cn7q9jkhh/brunch_wiki_screenshot_big.png" alt="Cozy Home" width="600"  /></a></td>
     <td><b>MazeMap - a simple tool for indoor navigation:</b><br />MazeMap is an indoor navigation utility that works in the browser on desktop and mobile devices. Customers with big indoor areas can provide MazeMap as a service to their visitors who can then use the MazeMap application to find their way around with a-to-b indoor paths, and viewing their own position inside a building where GPS signals don't work. Searching for any room also works beautifully. Check out the <a href="http://www.mazemap.com">Official MazeMap website</a> or test the application at <a href="http://use.mazemap.com">use.mazemap.com</a></td>
   </tr>
+  <tr>
+    <td><a href="http://www.dogkr.com">Dogkr</a></td>
+    <td><a href="http://www.dogkr.com"><img src="http://cdn.dogkr.com/static/images/home_shot.jpg" alt="Dogkr" /></a></td>
+    <td><a href="http://www.dogkr.com">Dogkr</a> is an online logger to record all your beloved dogs’ life moments, even tiny instants became timeless memories.</td>
+  </tr>
 </table>
