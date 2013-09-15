@@ -281,8 +281,8 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Straightforward ember bundle. Includes jQuery and tests are setup using mocha + chai.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/mutewinter/tapas-with-brunch">Tapas with Brunch</a></td>
-    <td><code>gh:mutewinter/tapas-with-brunch</code></td>
+    <td><a href="https://github.com/mutewinter/tapas-with-ember">Tapas with Ember</a></td>
+    <td><code>gh:mutewinter/tapas-with-ember</code></td>
     <td>CoffeeScript, Stylus, Handlebars, Ember Data, Ember Model</td>
     <td>A skeleton for rapid Ember development. Including automated Ember installation scripts, environment-specific JS builds, generators, and Rails.vim support.
     </td>
