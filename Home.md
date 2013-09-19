@@ -1,5 +1,5 @@
-### [Plugins](https://github.com/brunch/brunch/wiki/Plugins)
-### [Skeletons](https://github.com/brunch/brunch/wiki/Skeletons)
+* [Plugins](https://github.com/brunch/brunch/wiki/Plugins)
+* [Skeletons](https://github.com/brunch/brunch/wiki/Skeletons)
 
 # Articles / tutorials
 * [Build a Backbone/Brunch/Chaplin Backend With Python Flask and MongoDB](http://thomassileo.com/blog/2012/09/10/build-a-backbone-slash-brunch-slash-chaplin-backend-with-python-flask-and-mongodb/)
