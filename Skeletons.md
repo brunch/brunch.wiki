@@ -65,6 +65,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>HTML5 Boilerplate, Bootstrap, jQuery, Modernizr — includes individual bootstrap style files and javascript plugins so you can omit or modify them</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/vip32/brunch-with-marionette">Brunch with MarionetteJS</a></td>
+    <td><code>gh:vip32/brunch-with-marionette</code></td>
+    <td>CoffeeScript, Stylus, Handlebars, Bootstrap 3</td>
+    <td>Basic skeleton for brunch.io utilizing MarionetteJS, Handlebars, Stylus, Bootstrap and Backbone</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/SimbCo/brunch-with-marionette">Brunch with MarionetteJS</a></td>
     <td><code>gh:SimbCo/brunch-with-marionette</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
