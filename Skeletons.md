@@ -254,7 +254,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
     <td><code>gh:ksnyde/brunch-with-ember-sideloaded</code></td>
     <td>Javascript, LESS, Handlebars</td>
-    <td>HTML5 Boilerplate, jQuery and Auto Reload</td>
+    <td>Bootstrap 3, MomentJS, HTML5 Boilerplate, jQuery and Auto Reload</td>
   </tr>
   <tr>
     <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
