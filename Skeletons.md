@@ -10,6 +10,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
 * [EmberJS-based](#ember)
 * [SpineJS-based](#spine)
 * [AngularJS-based](#angular)
+* [Mobile-based](#html5-mobile)
 * [Bare](#bare) (no libs / frameworks)
 
 <table>
@@ -383,6 +384,15 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><code>gh:clonn/angular-express</code></td>
     <td>Coffeescript, Stylus, Angular, Express</td>
     <td>HTML5 Boilerplate, Angular.js, Express</td>
+  </tr>
+<tr>
+    <th id="html5-mobile" colspan="4">Mobile-based</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/connorblack/brunch-with-phonegap-lungo">Brunch with PhoneGap and Lungo</a></td>
+    <td><code>gh:connorblack/brunch-with-phonegap-lungo</code></td>
+    <td><a href="http://phonegap.com/">PhoneGap (Cordova)</a>, <a href="http://lungo.tapquo.com/">Lungo.js</a></td>
+    <td>Simple skeleton optimized for PhoneGap and integrated with Lungo.js for sexy prototyping. Easily create native-like mobile apps!</td>
   </tr>
   <tr>
     <th id="bare" colspan="4">Bare (no libs / frameworks)</th>
