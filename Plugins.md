@@ -57,3 +57,4 @@ Feel free to add your plugins.
 * [sprite-brunch](https://github.com/mllrsohn/sprite-brunch) — Language agnostic sprite generator for brunch 
 * [jspreprocess-brunch](https://github.com/jonuy/jspreprocess-brunch) — Adds C-style preprocessor directive support to JS brunch compilations.
 * [groundskeeper-brunch](https://github.com/aliel/groundskeeper-brunch) - Clean javascript files (remove console.log ect...) using [groundskeeper](https://github.com/Couto/groundskeeper).
+* [gzip-brunch](https://github.com/banyan/gzip-brunch) - Adds gzip support to brunch.
