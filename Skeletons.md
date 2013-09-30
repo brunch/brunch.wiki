@@ -370,7 +370,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
   <tr>
     <td><a href="https://github.com/Anaphase/cinnamon-toast-brunch">Cinnamon Toast Brunch</a></td>
     <td><code>gh:Anaphase/cinnamon-toast-brunch</code></td>
-    <td>AngularJS, CoffeeScript, Stylus, & SIML</td>
+    <td>CoffeeScript, Stylus, & SIML</td>
     <td>Never write a semicolon again! Cinnamon Toast Brunch focuses on concise and clean code.</td>
   </tr>
   <tr>
