@@ -368,10 +368,10 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Brunch with Twitter Bootstrap 2.3 extended by Bootswatch themes, Angular.JS, optional LiveScript or CoffeeScript and some extra libraries preconfigured and included such as D3.js, AngularUI, jQuery UI.</t>
   </tr>
   <tr>
-    <td><a href="https://github.com/jdmiller82/cinnamon-toast-brunch">Cinnamon Toast Brunch</a></td>
-    <td><code>gh:jdmiller82/cinnamon-toast-brunch</code></td>
-    <td>Zepto, LESS, SIML, Mordernizr</td>
-    <td>Lean and modern</td>
+    <td><a href="https://github.com/Anaphase/cinnamon-toast-brunch">Cinnamon Toast Brunch</a></td>
+    <td><code>gh:Anaphase/cinnamon-toast-brunch</code></td>
+    <td>AngularJS, CoffeeScript, Stylus, & SIML</td>
+    <td>Never write a semicolon again! Cinnamon Toast Brunch focuses on concise and clean code.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/aheuermann/Ultimate-Omelette-Brunch">Ultimate Omelette Brunch</a></td>
