@@ -389,7 +389,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><a href="https://github.com/codevinsky/brunch-with-edge-benedict">Brunch with Edge Benedict</a></td>
     <td><code>gh:codevinsky/brunch-with-edge-benedict</code></td>
     <td>Coffeescript, Less, Jade</td>
-    <td>Always kept up-to-date with the newest libraries: AngularJS 1.2.0-rc.2, Bootstrap 3, jQuery 2.0.3, Sling UI 0.1.2</td>
+    <td>Always kept up-to-date with the newest libraries: AngularJS 1.2.0-rc.2, Bootstrap 3, jQuery 2.0.3, Sling UI 0.2.0</td>
   </tr>
 <tr>
     <th id="html5-mobile" colspan="4">Mobile-based</th>
