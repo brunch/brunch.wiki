@@ -20,7 +20,7 @@ Feel free to add your plugins.
 * [Sass-brunch](https://github.com/brunch/sass-brunch). [Sass](http://sass-lang.com) is pretty popular in ruby community. Comes with [**compass**](http://compass-style.org) support.
 * [LESS-brunch](https://github.com/brunch/less-brunch). [LESS](http://lesscss.org) is the most popular dynamic stylesheet language.
 * [Compass Brunch](https://github.com/anthonyshort/compass-brunch) Compiles a project using Compass with support for the configuration file.
-* [autoprefixer-brunch](https://github.com/lydell/autoprefixer-brunch). [autoprefixer](https://github.com/ai/autoprefixer) parses plain CSS and takes care of all vendor prefixes, using data from the [Can I use...] compatibility tables.
+* [autoprefixer-brunch](https://github.com/lydell/autoprefixer-brunch). [autoprefixer](https://github.com/ai/autoprefixer) parses plain CSS and takes care of all vendor prefixes, using data from the [Can I use...](http://caniuse.com/) compatibility tables.
 
 ### Pre-compiled templates
 * [Handlebars-brunch](https://github.com/brunch/handlebars-brunch). [Handlebars](http://handlebarsjs.com/) are semantic logic-less templates, compatible with Mustache.
