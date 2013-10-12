@@ -291,7 +291,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td><a href="https://github.com/mutewinter/tapas-with-ember">Tapas with Ember</a></td>
     <td><code>gh:mutewinter/tapas-with-ember</code></td>
     <td>CoffeeScript, Stylus, Handlebars, Ember Data, Ember Model</td>
-    <td>A skeleton for rapid Ember development. Including automated Ember installation scripts, environment-specific JS builds, generators, and Rails.vim support.
+    <td>A skeleton for rapid Ember development. Including automated Ember installation scripts, environment-specific JS builds, generators, and Ember.vim support.
     </td>
   </tr>
   <tr>
