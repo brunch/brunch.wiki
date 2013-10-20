@@ -59,3 +59,4 @@ Feel free to add your plugins.
 * [jspreprocess-brunch](https://github.com/jonuy/jspreprocess-brunch) — Adds C-style preprocessor directive support to JS brunch compilations.
 * [groundskeeper-brunch](https://github.com/aliel/groundskeeper-brunch) - Clean javascript files (remove console.log ect...) using [groundskeeper](https://github.com/Couto/groundskeeper).
 * [gzip-brunch](https://github.com/banyan/gzip-brunch) - Adds gzip support to brunch.
+* [appcache-brunch](https://github.com/brunch/appcache-brunch) - Adds HTML5 .appcache generation to brunch.
