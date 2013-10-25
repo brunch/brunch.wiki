@@ -232,6 +232,12 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Backbone.js, Bootstrap 3, Karma Test Runner</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/sjlu/brunch-time">Brunch Time</a></td>
+    <td><code>gh:sjlu/brunch-time</code></td>
+    <td>Javascript, LESS, Handlebars</td>
+    <td>Bower, Backbone.js, Normalize.css, lesshat</td>
+  </tr>
+  <tr>
     <th id="ember" colspan="4">EmberJS-based</th>
   </tr>
   <tr>
