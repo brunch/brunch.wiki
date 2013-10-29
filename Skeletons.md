@@ -104,13 +104,13 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
   </tr>
   <tr>
     <td><a href="https://github.com/timebox-designs/pineapple-in-a-can">Pineapple in a Can</a></td>
-    <td><code>gh:timebox-designs/pineapple-in-a-can.git</code></td>
+    <td><code>gh:timebox-designs/pineapple-in-a-can</code></td>
     <td>JavaScript, Stylus</td>
     <td>Backbone, bootstrap, font awesome, handlebars, jQuery, marionette, swag and underscore. Chock full of yummy goodness!</td>
   </tr>
   <tr>
     <td><a href="https://github.com/timebox-designs/canned-coral">Canned Coral</a></td>
-    <td><code>gh:timebox-designs/canned-coral.git</code></td>
+    <td><code>gh:timebox-designs/canned-coral</code></td>
     <td>JavaScript, Stylus</td>
     <td>A copy of Pineapple in a Can with a reverse proxy.</td>
   </tr>
