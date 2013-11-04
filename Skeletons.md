@@ -471,3 +471,7 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Minimal skeleton based on brunch-with-brunch for jade/stylus lovers.</td>
   </tr>
 </table>
+
+<code>
+[].slice.call(document.querySelectorAll('.markdown-body table tr')).map(function(_) {var td = _.querySelectorAll('td')[1]; return td}).filter(function(_) {return _}).map(function(_){return _.textContent})
+</code>
