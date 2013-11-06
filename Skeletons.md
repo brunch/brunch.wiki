@@ -3,6 +3,8 @@ Skeleton is an application template that you can initialize with `brunch new <sk
 
 Feel free to add your own skeletons here. Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
+Take a look at http://brunch.io/skeletons.html for this list ordered by stars on GitHub.
+
 **Categories:**
 
 * [Backbone.js-based](#backbone) (with framework)
@@ -471,5 +473,4 @@ Feel free to add your own skeletons here. Preferably skeletons should have their
     <td>Minimal skeleton based on brunch-with-brunch for jade/stylus lovers.</td>
   </tr>
 </table>
-
 
