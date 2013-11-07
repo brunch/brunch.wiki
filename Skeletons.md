@@ -407,6 +407,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>HTML5 Boilerplate, Angular.js, Express</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/tdumitrescu/fast-and-pointed-brunch">Fast and Pointed Brunch</a></td>
+    <td><code>gh:tdumitrescu/fast-and-pointed-brunch</code></td>
+    <td>Express, AngularJS, Coffeescript, Less, Jade</td>
+    <td>Clean client-server architecture: AngularJS frontend with an Express backend serving only JSON APIs</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/codevinsky/brunch-with-edge-benedict">Brunch with Edge Benedict</a></td>
     <td><code>gh:codevinsky/brunch-with-edge-benedict</code></td>
     <td>Coffeescript, Less, Jade</td>
