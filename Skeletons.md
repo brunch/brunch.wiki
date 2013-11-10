@@ -47,7 +47,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/jupl/chapless-brunch">Chapless Brunch</a></td>
     <td><code>gh:jupl/chapless-brunch</code></td>
     <td>CoffeeScript, LESS, eco</td>
-    <td>jQuery, Clearless, Twitter Bootstrap, Font Awesome, Backbone.stickit, Underscore.string. Cake tasks included. There's also a <a href="https://github.com/jupl/chapless-brunch/tree/cordova">variant with Cordova.</a></td>
+    <td>Backbone, Chaplin, jQuery, Lo-Dash, LESS Hat. Jake tasks included. Support for Exoskeleton and Rivets.js is included. There's also a <a href="https://github.com/jupl/chapless-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/Nami-Doc/sticky-brunch">Sticky Brunch</a></td>
