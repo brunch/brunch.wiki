@@ -316,6 +316,13 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/denya133/brunch-with-ember-and-express">Brunch with Ember and Express</a></td>
+    <td><code>gh:denya133/brunch-with-ember-and-express</code></td>
+    <td>CoffeeScript, Stylus, Handlebars, Ember, Ember Data, Express</td>
+    <td>A skeleton for rapid Ember and Express development. Including automated Ember installation scripts, environment-specific JS builds, generators, and etc.
+    </td>
+  </tr>
+  <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
@@ -479,4 +486,3 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Minimal skeleton based on brunch-with-brunch for jade/stylus lovers.</td>
   </tr>
 </table>
-
