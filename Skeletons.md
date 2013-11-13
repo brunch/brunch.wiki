@@ -318,8 +318,8 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
   <tr>
     <td><a href="https://github.com/denya133/brunch-with-ember-and-express">Brunch with Ember and Express</a></td>
     <td><code>gh:denya133/brunch-with-ember-and-express</code></td>
-    <td>CoffeeScript, Stylus, Handlebars, Ember, Ember Data, Express</td>
-    <td>A skeleton for rapid Ember and Express development. Including automated Ember installation scripts, environment-specific JS builds, generators, and etc.
+    <td>CoffeeScript, Stylus, Handlebars, Ember, Ember Data, Express, Twitter Bootstrap (Stylus version), jQuery, Keyword, Ember Bootstrap and Auto Reload</td>
+    <td>A skeleton for automate Ember and Express development in one HTML5 Boilerplate. Including automated Ember installation scripts, environment-specific JS builds, generators, and etc. 
     </td>
   </tr>
   <tr>
