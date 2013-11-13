@@ -299,8 +299,8 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
   <tr>
     <td><a href="https://github.com/jupl/cinder-brunch">Cinder Brunch</a></td>
     <td><code>gh:jupl/cinder-brunch</code></td>
-    <td>CoffeeScript, Handlebars, LESS</td>
-    <td>Clearless, Twitter Bootstrap, Font Awesome. Require statements are not need for Ember modules. Cake tasks included. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
+    <td>JavaScript, Handlebars, Stylus</td>
+    <td>Pre-compiled Handlebars, proper builds for dev/prod, plus lots of goodies for development and testing. There's also a <a href="https://github.com/jupl/cinder-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
     <td><a href="https://github.com/abronte/brunch-on-fire">Brunch on fire</a></td>
