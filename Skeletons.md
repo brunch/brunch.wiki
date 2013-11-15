@@ -425,7 +425,13 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Coffeescript, Less, Jade</td>
     <td>Always kept up-to-date with the newest libraries: AngularJS 1.2.0-rc.3, Bootstrap 3, jQuery 2.0.3, Sling UI 0.2.3</td>
   </tr>
-<tr>
+  <tr>
+    <td><a href="https://github.com/jupl/aang-brunch">Aang Brunch</a></td>
+    <td><code>gh:jupl/aang-brunch</code></td>
+    <td>JavaScript, HTML, Stylus, ngmin</td>
+    <td>Pre-loaded templates in cache, ngmin preminification, plus lots of goodies for development and testing. There's also a <a href="https://github.com/jupl/aang-brunch/tree/cordova">variant with Cordova.</a></td>
+  </tr>
+  <tr>
     <th id="html5-mobile" colspan="4">Mobile-based</th>
   </tr>
   <tr>
