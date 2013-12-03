@@ -326,6 +326,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/omarfouad/brunch-spine-sass">Brunch with Spine and Sass</a></td>
+    <td><code>gh:omarfouad/brunch-spine-sass</code></td>
+    <td>CoffeeScript, SASS, jQuery and Spine</td>
+    <td>Alternative to the Hem workflow with support for SASS files</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/damiencaselli/spine-on-brunch">Spine on Brunch</a></td>
     <td><code>gh:damiencaselli/spine-on-brunch</code></td>
     <td>CoffeeScript, CSS, Handlebars</td>
