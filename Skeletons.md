@@ -32,6 +32,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Chaplin, Backbone, HTML5 Boilerplate, jQuery. Perfect for big applications</td>
   </tr>
   <tr>
+    <td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin JS</a></td>
+    <td><code>gh:paulmillr/brunch-with-chaplin-js</code></td>
+    <td>JavaScript, Stylus, Handlebars</td>
+    <td>Chaplin, Backbone, HTML5 Boilerplate, jQuery. Perfect for big applications. Same as Brunch with Chaplin, but in plain js</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/stefanvermaas/brunch-with-sass">Brunch with SASS</a></td>
     <td><code>gh:stefanvermaas/brunch-with-sass</code></td>
     <td>CoffeeScript, <a href="https://sass-lang.org">Sass</a>, Handlebars</td>
