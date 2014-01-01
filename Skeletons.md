@@ -228,6 +228,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Custom server.coffee that watches your Express server files and restarts on hot code changes. Uses Jade for client and server side templates. Includes express framework generators and Mocha/Chai/Sinon for testacular testing. Everything hipsters has, and more...</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/jerfowler/ExpressBrunchJade">Express Brunch with Jade &amp; Sass</a></td>
+    <td><code>gh:thomporter/ExpressBrunchJadeSass</code></td>
+    <td>CoffeeScript, Sass, Jade</td>
+    <td>Clone of ExpressBrunchJade with Sass instead of Stylus and updated to Bootstrap 3.0.3 and FontAwesome 4.0.3</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/eriwen/brunch-jade-bootstrap-and-coffee">Brunch with Bootstrap, Sass, and Coffee</a></td>
     <td><code>gh:eriwen/brunch-jade-bootstrap-and-coffee</code></td>
     <td>CoffeeScript, Sass, Jade</td>
