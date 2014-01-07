@@ -335,6 +335,13 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/kellyjandrews/smoldering-brunch">Smoldering Brunch</a></td>
+    <td><code>gh:kellyjandrews/smoldering-brunch</code></td>
+    <td>Javascript, Handlebars, Ember, Ember Data, EmberFire, Twitter Bootstrap, jQuery</td>
+    <td>A skeleton for smoking fast applications utilizing real-time data API <a href="https://www.firebase.com/">Firebase</a>. 
+    </td>
+  </tr>
+  <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
