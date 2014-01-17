@@ -457,6 +457,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Pre-loaded templates in cache, ngmin preminification, plus lots of goodies for development and testing. There's also a <a href="https://github.com/jupl/aang-brunch/tree/cordova">variant with Cordova.</a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Anonyfox/node-webkit-hipster-seed">Node-Webkit Hipster Seed</a></td>
+    <td><code>gh:Anonyfox/node-webkit-hipster-seed</code></td>
+    <td>Node-Webkit, Grunt building, brunch-angular-seed (Jade, Less, Coffeescript, Angular, Bootstrap)</td>
+    <td>Ready to Use Skeleton to build Desktop Applications with all the Web goodies of today.</td>
+  </tr>
+  <tr>
     <th id="html5-mobile" colspan="4">Mobile-based</th>
   </tr>
   <tr>
