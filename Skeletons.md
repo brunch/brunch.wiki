@@ -529,4 +529,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Jade, Stylus</td>
     <td>Minimal skeleton based on brunch-with-brunch for jade/stylus lovers.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/KATT/brunch-jade-stylus-coffee">Brunch with Jade, Stylus and CoffeeScript</a></td>
+    <td><code>gh:KATT/brunch-jade-stylus-coffee</code></td>
+    <td>Jade, Stylus, CoffeeScript</td>
+    <td>Bare-bones skeleton based on <a href="https://github.com/TessaHarmon/brunch-jade-stylus">brunch-jade-stylus</a> with CoffeeScript added.</td>
+  </tr>
 </table>
