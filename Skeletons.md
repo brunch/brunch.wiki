@@ -267,6 +267,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th id="ember" colspan="4">EmberJS-based</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
+    <td><code>gh:ksnyde/brunch-with-ember-sideloaded</code></td>
+    <td>Javascript, LESS, Handlebars</td>
+    <td>Bootstrap 3, MomentJS, SimpleAuthentication, Swag, FontAwesome, testing with Karma</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
     <td><code>gh:icholy/ember-brunch</code></td>
     <td>JavaScript, CSS, Handlebars</td>
@@ -283,12 +289,6 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><code>gh:huafu/brunch-with-ember-and-bootstrap</code></td>
     <td>CoffeeScript, Ember, Ember data, Stylus and Handlebars</td>
     <td>HTML5 Boilerplate, Twitter Bootstrap (Stylus version), jQuery, Keyword, Ember Bootstrap and Auto Reload</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
-    <td><code>gh:ksnyde/brunch-with-ember-sideloaded</code></td>
-    <td>Javascript, LESS, Handlebars</td>
-    <td>Bootstrap 3, MomentJS, HTML5 Boilerplate, jQuery and Auto Reload</td>
   </tr>
   <tr>
     <td><a href="https://github.com/tricinel/brunch-ember-sassy">Sassy Brunch with Ember and CoffeeSoup</a></td>
