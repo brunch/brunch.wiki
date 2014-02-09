@@ -270,7 +270,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
     <td><code>gh:ksnyde/brunch-with-ember-sideloaded</code></td>
     <td>Javascript, LESS, Handlebars</td>
-    <td>Bootstrap 3, MomentJS, SimpleAuthentication, Swag, FontAwesome, testing with Karma</td>
+    <td>Bootstrap 3, MomentJS, SimpleAuthentication, Swag, FontAwesome, testing with Karma/Qunit</td>
   </tr>
   <tr>
     <td><a href="https://github.com/icholy/ember-brunch">Brunch with Ember</a></td>
