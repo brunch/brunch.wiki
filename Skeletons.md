@@ -346,7 +346,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/StrangeLooperStudio/brunch-to-the-future">Brunch to the Future</a></td>
     <td><code>gh:StrangeLooperStudio/brunch-to-the-future</code></td>
     <td>NPM: Es6 Modules, Javascript, JsHint, Handlebars, Less, Auto-reload.  Bower packages: Ember, Bootstrap, Modernizr</td>
-    <td>Basic Ember skeleton with Es6 Module support, using Bower for package management. <a href="http://bit.ly/1c2qxUK">Tutorial here</a>.</td>
+    <td>Basic Ember skeleton with Es6 Module support, using Bower for package management. <a href="http://strangelooper.com/articles/brunch-to-the-future/">Tutorial here</a>.</td>
   </tr>
   <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
