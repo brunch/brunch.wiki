@@ -183,7 +183,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/meleyal/brunch-crumbs">Brunch Crumbs</a></td>
     <td><code>gh:meleyal/brunch-crumbs</code></td>
     <td>CoffeeScript, jQuery, Sass, Eco</td>
-    <td>Minimal structure based on H5BP, testing via Karma/Jasmine, Docs via Docco, deployment via Heroku.</td>
+    <td>Minimal structure based on H5BP, CoffeeScript, jQuery, SCSS, Eco</td>
   </tr>
   <tr>
     <td><a href="https://github.com/brunch/simple-coffee-skeleton">Brunch with Coffee</a></td>
