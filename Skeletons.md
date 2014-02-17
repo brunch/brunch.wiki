@@ -349,6 +349,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Basic Ember skeleton with Es6 Module support, using Bower for package management. <a href="http://strangelooper.com/articles/brunch-to-the-future/">Tutorial here</a>.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/eflexsystems/brunch-with-expresso">Brunch With Expresso</a></td>
+    <td><code>gh:eflexsystems/brunch-with-expresso</code></td>
+    <td>jQuery, Ember.js, Lodash, Moment.js, Bootstrap, Emblem, Swag, Font-Awesome, Stylus, Express, Socket.io, Mocha, Chai, Sinon</td>
+    <td>An Ember skeleton with an Express.js backend. Also features a fork of the emblem-brunch plugin which allows the pod development style as described <a href="http://emberjs.com/blog/2013/12/17/whats-coming-in-ember-in-2014.html#toc_pod-directory-structure">here</a>.</td>
+  </tr>
+  <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
