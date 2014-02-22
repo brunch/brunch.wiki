@@ -476,6 +476,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Ready to Use Skeleton to build Desktop Applications with all the Web goodies of today.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/jakubburkiewicz/brunch-scab">"SCAB" Brunch</a></td>
+    <td><code>gh:jakubburkiewicz/brunch-scab</code></td>
+    <td>SASS, CoffeeScript, Angular, Bootstrap</td>
+    <td>Additional elements: ngMin + UglifyJS and Clean CSS</td>
+  </tr>
+  <tr>
     <th id="html5-mobile" colspan="4">Mobile-based</th>
   </tr>
   <tr>
