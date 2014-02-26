@@ -12,6 +12,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
 * [EmberJS-based](#ember)
 * [SpineJS-based](#spine)
 * [AngularJS-based](#angular)
+* [KnockoutJS-based](#knockout)
 * [Mobile-based](#html5-mobile)
 * [Bare](#bare) (no libs / frameworks)
 
@@ -480,6 +481,15 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><code>gh:jakubburkiewicz/brunch-scab</code></td>
     <td>SASS, CoffeeScript, Angular, Bootstrap</td>
     <td>Additional elements: ngMin + UglifyJS and Clean CSS</td>
+  </tr>
+  <tr>
+    <th id="knockout" colspan="4">Knockout-based</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/julienaubert/brunch_knockout/">Brunch Knockout</a></td>
+    <td><code>gh:julienaubert/brunch_knockout</code></td>
+    <td><a href="http://knockoutjs.com/">Knockout</a>, JavaScript</td>
+    <td>Code with knockout, autoreload in browser, Karma to autowatch your app-files and re-run tests with code-coverage. HTML5-Boilerplate. Up-to-date with latest brunch (as of 26th Feb 2014)</td>
   </tr>
   <tr>
     <th id="html5-mobile" colspan="4">Mobile-based</th>
