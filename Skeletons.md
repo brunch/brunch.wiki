@@ -557,4 +557,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Jade, Stylus, CoffeeScript</td>
     <td>Bare-bones skeleton based on <a href="https://github.com/TessaHarmon/brunch-jade-stylus">brunch-jade-stylus</a> with CoffeeScript added.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/uxnow/brunch-with-mocha">Brunch with mocha</a></td>
+    <td><code>gh:uxnow/brunch-with-mocha</code></td>
+    <td>Mocha, Chai, Sinon, CoffeeScript</td>
+    <td>simplify package development for browser, with mocha, chai, sinon, coffeescript and more.</td>
+  </tr>
 </table>
