@@ -356,6 +356,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>An Ember skeleton with an Express.js backend. Also features a fork of the emblem-brunch plugin which allows the pod development style as described <a href="http://emberjs.com/blog/2013/12/17/whats-coming-in-ember-in-2014.html#toc_pod-directory-structure">here</a>.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/zipfworks/zippy-brunch">Zippy Brunch</a></td>
+    <td><code>gh:zipfworks/zippy-brunch</code></td>
+    <td>Coffescript, Less, Emblem</td>
+    <td>Zippy Brunch manages dependencies with Bower and includes Bootsrap 3's LESS code (so that you can edit variables.less.) Zippy Brunch contains a tiny Reddit client that demonstrates using Ember Model to talk to an API and testing an Ember app with Mocha, Sinon, and Chai.</td>
+  </tr>
+  <tr>
     <th id="spine" colspan="4">SpineJS-based</th>
   </tr>
   <tr>
