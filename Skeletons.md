@@ -513,7 +513,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/noahdecoco/brunch-in-snazzy-underpants">Brunch-in-Snazzy-Underpants</a></td>
     <td><code>gh:noahdecoco/brunch-in-snazzy-underpants</code></td>
     <td>—</td>
-    <td>Based on dead-simple, this skeleton has 'just a bit' more than the bare minimum to comfortably start a single page site. Includes Stylus, jQuery, Coffee and GSAP for easy animations.</td>
+    <td>Based on dead-simple, this skeleton has 'just a bit' more than the bare minimum to comfortably start a single page site. Includes Bootstrap, Stylus, jQuery, Coffee and GSAP for easy animations.</td>
   </tr>
 
   <tr>
