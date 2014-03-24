@@ -523,6 +523,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Dead-simple brunch skeleton. No opinions, just empty dirs and minimal configs.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/AmilKey/brunch-with-express-socketio">Brunch with Express, Socket.IO, Jade </a></td>
+    <td><code>gh:AmilKey/brunch-with-express-socketio</code></td>
+    <td>CoffeeScript, Stylus, Express, Jade, Socket.IO, Scaffolt, Twitter Bootstrap (Stylus version), jQuery, Keyword and Auto Reload</td>
+    <td>Simple skeleton without any frameworks on Express+Socket.IO+Jade+CoffeScript and scaffolt for express</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
     <td><code>gh:gkz/brunch-bare-livescript</code></td>
     <td>LiveScript, Less</td>
