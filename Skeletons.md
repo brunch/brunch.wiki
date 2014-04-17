@@ -582,4 +582,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Mocha, Chai, Sinon, CoffeeScript</td>
     <td>simplify package development for browser, with mocha, chai, sinon, coffeescript and more.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/elishacook/brunch-angular-black">Brunch angular black</a></td>
+    <td><code>gh:elishacook/brunch-angular-black</code></td>
+    <td>AngularJS (route, template compilation), Stylus, JSHint, Karma + Jasmine</td>
+    <td>A simple angular setup for large projects</td>
+  </tr>
 </table>
