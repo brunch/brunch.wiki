@@ -588,4 +588,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>AngularJS (route, template compilation), Stylus, JSHint, Karma + Jasmine</td>
     <td>A simple angular setup for large projects</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/adrianleb/brunch-on-a-diet">Brunch on a diet</a></td>
+    <td><code>gh:adrianleb/brunch-on-a-diet</code></td>
+    <td>Coffeescript, Stylus and less opinionated compiled js</td>
+    <td>Bare-bone skeleton for any size project with default coffeescript wrapper on compiled js.</td>
+  </tr>
 </table>
