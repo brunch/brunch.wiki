@@ -431,8 +431,8 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
   <tr>
     <td><a href="https://github.com/ocombe/angular-brunch-seed-no-fuss">Angular & Brunch - No fuss</a></td>
     <td><code>gh:ocombe/angular-brunch-seed-no-fuss</code></td>
-    <td>Compass, Sass, Initializr</td>
-    <td>Built on <a href="https://github.com/scoarescoare/angular-brunch-true-north">Brunch Facing True North</a> with updated libs and without Jade / Coffeescript</td>
+    <td>Angular, SASS-Bootstrap 3 & Bourbon, </td>
+    <td>Brunch with an Angular seed featuring SASS-Bootstrap 3. No ruby (using Node-SASS & Bourbon), no Jade, no Coffeescript. Unit tests with karma & e2e tests with protractor.</td>
   </tr>
 <tr>
     <td><a href="https://github.com/exlee/brunch-on-asteroids">Brunch On Asteroids</a></td>
