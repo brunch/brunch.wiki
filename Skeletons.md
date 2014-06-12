@@ -404,6 +404,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Coffeescript, Less, Jade</td>
     <td>Twitter Bootstrap with themes, <a href="https://github.com/vojtajina/testacular">Testacular</a> for unit tests</td>
   </tr>
+<tr>
+<td>★ <a href="https://github.com/konsumer/brunch-daydrunk">Day-drunk Brunch</a></td>
+<td><code>gh:konsumer/brunch-daydrunk</code></td>
+<td>Javascript, LESS</td>
+<td>Modular quick-start for AngularJS v1.2.16, express 4.4.1, Bootstrap 3, passport auth &amp; more</td>
+</tr>
   <tr>
     <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
     <td><code>gh:clkao/angular-brunch-seed-livescript</code></td>
