@@ -410,6 +410,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
 <td>Javascript, LESS</td>
 <td>Modular quick-start for AngularJS v1.2.16, express 4.4.1, Bootstrap 3, passport auth &amp; more</td>
 </tr>
+<tr>
+<td>★ <a href="https://github.com/konsumer/brunch-onthego">Brunch On-the-go</a></td>
+<td><code>gh:konsumer/brunch-onthego</code></td>
+<td>Javascript, LESS</td>
+<td>Cordova ionic quickstart for super-slick, native-feeling, hybrid apps</td>
+</tr>
   <tr>
     <td><a href="https://github.com/clkao/angular-brunch-seed-livescript">Brunch with AngularJS in LiveScript</a></td>
     <td><code>gh:clkao/angular-brunch-seed-livescript</code></td>
