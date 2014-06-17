@@ -413,7 +413,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
 <tr>
 <td>★ <a href="https://github.com/konsumer/brunch-onthego">Brunch On-the-go</a></td>
 <td><code>gh:konsumer/brunch-onthego</code></td>
-<td>Javascript, LESS</td>
+<td>Javascript, SASS</td>
 <td>Cordova ionic quickstart for super-slick, native-feeling, hybrid apps</td>
 </tr>
   <tr>
