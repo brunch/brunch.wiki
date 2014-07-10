@@ -63,6 +63,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Includes <a href="http://nytimes.github.com/backbone.stickit/">Stickit</a> for MVVM-like behavior. No CSS framework included.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/coderek/spa-bootstrap">SPA Bootstrap</a></td>
+    <td><code>gh:coderek/spa-bootstrap</code></td>
+    <td>CoffeeScript, SCSS, Handlebars</td>
+    <td>Backbone, Marionette, jQuery, Lo-Dash, Bourbon, Express. Nicely Configured for Single Page Routing.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/vip32/brunch-with-chaplin-and-bootstrap">Brunch with Chaplin and Bootstrap</a></td>
     <td><code>gh:vip32/brunch-with-chaplin-and-bootstrap</code></td>
     <td>CoffeeScript, Stylus, Handlebars</td>
