@@ -1,7 +1,7 @@
 # Brunch skeletons
 Skeleton is an application template that you can initialize with `brunch new <skeleton-address>`. `<skeleton-address>` can be git or GitHub URL, like `https://github.com/paulmillr/brunch-with-chaplin` or GitHub short-cut, like `gh:paulmillr/brunch-with-chaplin`.
 
-Add your skeleton to [brunch.io skeletons](http://www.brunch.io/skeletons.html) listing on the website.
+Add your skeleton to [brunch.io skeletons](http://www.brunch.io/skeletons.html) listing on the website by submitting a PR to [`brunch/brunch.github.io`](https://github.com/brunch/brunch.github.io) (update Jade templates from `brunch` branch).
 
 Feel free to also add your own skeletons here. Preferably skeletons should have their own name (brunch with eggs and bacon, brunch with hipsters etc.) instead of list of used technologies.
 
