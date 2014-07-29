@@ -132,6 +132,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>A copy of Pineapple in a Can with a reverse proxy.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/oddpixel/brunch-steak-eggs">Brunch with Steak and Eggs</a></td>
+    <td><code>gh:oddpixel/brunch-steak-eggs</code></td>
+    <td>JavaScript, LESS, Handlebars</td>
+    <td>Bootstrap, Backbone, Marionette, Handlebars, jQuery, LESS</td>
+  </tr>
+  <tr>
     <th id="backbone-plain" colspan="4">Plain backbone.js-based</th>
   </tr>
   <tr>
@@ -613,5 +619,17 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><code>gh:adrianleb/brunch-on-a-diet</code></td>
     <td>Coffeescript, Stylus and less opinionated compiled js</td>
     <td>Bare-bone skeleton for any size project with default coffeescript wrapper on compiled js.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/oddpixel/brunch-steak">Brunch with Steak</a></td>
+    <td><code>gh:oddpixel/brunch-steak</code></td>
+    <td>JavaScript, LESS</td>
+    <td>Bootstrap 3, jQuery, LESS</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/oddpixel/brunch-buttered-koken">Brunch with Buttered Koken</a></td>
+    <td><code>gh:oddpixel/brunch-buttered-koken</code></td>
+    <td>JavaScript, LESS</td>
+    <td>A skeleton for [Koken](http://koken.me/) plugin development.</td>
   </tr>
 </table>
