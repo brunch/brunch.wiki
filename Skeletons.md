@@ -630,6 +630,6 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><a href="https://github.com/oddpixel/brunch-buttered-koken">Brunch with Buttered Koken</a></td>
     <td><code>gh:oddpixel/brunch-buttered-koken</code></td>
     <td>JavaScript, LESS</td>
-    <td>A skeleton for [Koken](http://koken.me/) plugin development.</td>
+    <td>A skeleton for <a href="http://koken.me/">Koken</a> plugin development.</td>
   </tr>
 </table>
