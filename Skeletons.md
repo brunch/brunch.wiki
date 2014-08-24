@@ -26,7 +26,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th>Description & additions</th>
   </tr>
   <tr>
-    <th id="backbone" colspan="4">Backbone.js-based (with framework)</th>
+    <th id="backbone" colspan="4">Backbone.js-based (with framework)<a name="backbone"></a></th>
   </tr>
   <tr>
     <td>★ <a href="https://github.com/paulmillr/brunch-with-chaplin">Brunch with Chaplin</a></td>
