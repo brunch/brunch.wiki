@@ -138,7 +138,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Bootstrap, Backbone, Marionette, Handlebars, jQuery, LESS</td>
   </tr>
   <tr>
-    <th id="backbone-plain" colspan="4">Plain backbone.js-based</th>
+    <th id="backbone-plain" colspan="4">Plain backbone.js-based<a name="backbone-plain"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/elving/brunch-with-hipsters">Brunch with Hipsters</a></td>
@@ -279,7 +279,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Bower, Backbone.js, Normalize.css, lesshat</td>
   </tr>
   <tr>
-    <th id="ember" colspan="4">EmberJS-based</th>
+    <th id="ember" colspan="4">EmberJS-based<a name="ember"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/ksnyde/brunch-with-ember-sideloaded">Brunch with Ember Sideloaded</a></td>
@@ -376,7 +376,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Zippy Brunch manages dependencies with Bower and includes Bootsrap 3's LESS code (so that you can edit variables.less.) Zippy Brunch contains a tiny Reddit client that demonstrates using Ember Model to talk to an API and testing an Ember app with Mocha, Sinon, and Chai.</td>
   </tr>
   <tr>
-    <th id="spine" colspan="4">SpineJS-based</th>
+    <th id="spine" colspan="4">SpineJS-based<a name="spine"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/omarfouad/brunch-spine-sass">Brunch with Spine and Sass</a></td>
@@ -404,7 +404,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>jQuery, Mocha. Tests run with no need to build into public/ directory or duplicate test/vendor libraries. For those who want to bundle libs specifically made for CoffeeScript.</td>
   </tr>
   <tr>
-    <th id="angular" colspan="4">AngularJS-based</th>
+    <th id="angular" colspan="4">AngularJS-based<a name="angular"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/ashleydavis/AngularJS-Skeleton">Simple Brunch with AngularJS</a></td>
@@ -515,7 +515,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Additional elements: ngMin + UglifyJS and Clean CSS</td>
   </tr>
   <tr>
-    <th id="knockout" colspan="4">Knockout-based</th>
+    <th id="knockout" colspan="4">Knockout-based<a name="knockout"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/julienaubert/brunch_knockout/">Brunch Knockout</a></td>
@@ -524,7 +524,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Code with knockout, autoreload in browser, Karma to autowatch your app-files and re-run tests with code-coverage. HTML5-Boilerplate. Up-to-date with latest brunch (as of 26th Feb 2014)</td>
   </tr>
   <tr>
-    <th id="html5-mobile" colspan="4">Mobile-based</th>
+    <th id="html5-mobile" colspan="4">Mobile-based<a name="html5-mobile"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/connorblack/brunch-with-moby">Brunch with Moby</a></td>
@@ -533,7 +533,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Simple skeleton optimized for PhoneGap and integrated with Lungo.js for sexy prototyping. Easily create native-like mobile apps!</td>
   </tr>
   <tr>
-    <th id="bare" colspan="4">Bare (no libs / frameworks)</th>
+    <th id="bare" colspan="4">Bare (no libs / frameworks)<a name="bare"></a></th>
   </tr>
   <tr>
     <td><a href="https://github.com/noahdecoco/brunch-in-snazzy-underpants">Brunch-in-Snazzy-Underpants</a></td>
