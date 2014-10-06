@@ -370,6 +370,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>An Ember skeleton with an Express.js backend. Also features a fork of the emblem-brunch plugin which allows the pod development style as described <a href="http://emberjs.com/blog/2013/12/17/whats-coming-in-ember-in-2014.html#toc_pod-directory-structure">here</a>.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Pumpapa/brunch-with-riak-ember">Brunch With Riak and Ember</a></td>
+    <td><code>gh:Pumpapa/brunch-with-riak-ember</code></td>
+    <td>Riak, Webmachine, riak-erlang-client, jQuery, Ember.js, Lodash, Moment.js, Bootstrap, Emblem, Font-Awesome, Stylus, Express</td>
+    <td>This is template with Ember front-end, a WebMachine Rest server which accesses Riak (persistence) through the riak-erlang-client.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/zipfworks/zippy-brunch">Zippy Brunch</a></td>
     <td><code>gh:zipfworks/zippy-brunch</code></td>
     <td>Coffescript, Less, Emblem</td>
