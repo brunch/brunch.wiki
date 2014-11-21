@@ -555,9 +555,9 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Dead-simple brunch skeleton. No opinions, just empty dirs and minimal configs.</td>
   </tr>
  <tr>
-    <td><a href="https://github.com/dobromir-hristov/brunch-with-whey-protein">Brunch-with-Whey-Protein</a></td>
+    <td><a href="https://github.com/dobromir-hristov/brunch-with-whey-protein">Brunch with Whey Protein</a></td>
     <td><code>gh:dobromir-hristov/brunch-with-whey-protein</code></td>
-    <td>—</td>
+    <td>SASS, Foundation</td>
     <td>This skeleton is based on the Foundation framework. It a basic website kick starter. Includes Foundation, SASS, jQuery, Bourbon.</td>
   </tr>
   <tr>
