@@ -521,6 +521,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Additional elements: ngMin + UglifyJS and Clean CSS</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/smokku/brunch-with-dragons">Brunch with Dragons</a></td>
+    <td><code>gh:smokku/brunch-with-dragons</code></td>
+    <td>LESS, Jade, Bootstrap, FontAwesome, AngularJS, AngularUI, Bower, Brunch, Karma, Mocha, Chai, Sinon, Protractor, LiveScript</td>
+    <td>Frontend (API based) application with streamlined workflow explained by many examples.</td>
+  </tr>
+  <tr>
     <th id="knockout" colspan="4">Knockout-based<a name="knockout"></a></th>
   </tr>
   <tr>
