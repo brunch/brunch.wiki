@@ -650,4 +650,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>JavaScript, LESS</td>
     <td>A skeleton for <a href="http://koken.me/">Koken</a> plugin development.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/kursion/brunch-skeleton-lacr">Brunch Skeleton LACR</a></td>
+    <td><code>gh:kursion/brunch-skeleton-lacr</code></td>
+    <td><strong>L</strong>ESS, <strong>F</strong>ont-Awesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
+    <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
+  </tr>
 </table>
