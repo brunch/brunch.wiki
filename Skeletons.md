@@ -413,12 +413,6 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th id="angular" colspan="4">AngularJS-based<a name="angular"></a></th>
   </tr>
   <tr>
-    <td><a href="https://github.com/ashleydavis/AngularJS-Skeleton">Simple Brunch with AngularJS</a></td>
-    <td><code>gh:ashleydavis/AngularJS-Skeleton</code></td>
-    <td></td>
-    <td>AngularJS v1.1.4 and jQuery v2.0.2</td>
-  </tr>
-  <tr>
     <td>★ <a href="https://github.com/scotch/angular-brunch-seed">Brunch with AngularJS</a></td>
     <td><code>gh:scotch/angular-brunch-seed</code></td>
     <td>Coffeescript, Less, Jade</td>
