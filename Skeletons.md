@@ -279,7 +279,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Bower, Backbone.js, Normalize.css, lesshat</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/morriswchris/brunch-with-backbacon</a></td>
+    <td><a href="https://github.com/morriswchris/brunch-with-backbacon"</a>Brunch with Back Bacon</td>
     <td><code>gh:morriswchris/brunch-with-backbacon</code></td>
     <td>Underscore templates (JST precompilation), LESS styles, backbone, bootstrap, font awesome, plain JS</td>
     <td>Minimal Brunch Skeleton with Underscore templates, JST pre-compilation, bootstrap, font-awesome, LESS styles, backbone, and vanilla JS</td>
