@@ -527,6 +527,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Frontend (API based) application with streamlined workflow explained by many examples.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/borisschapira/brunch-with-a-sassy-zigzag">Brunch with a Sassy Zigzag</a></td>
+    <td><code>gh:borisschapira/brunch-with-a-sassy-zigzag</code></td>
+    <td>AngularJS (route, directive, filter, template compilation), JSHint, Sass, Karma + Jasmine</td>
+    <td>An angular setup with Sass</td>
+  </tr>
+  <tr>
     <th id="knockout" colspan="4">Knockout-based<a name="knockout"></a></th>
   </tr>
   <tr>
