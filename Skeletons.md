@@ -662,4 +662,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><strong>L</strong>ESS, <strong>F</strong>ont-Awesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
     <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/kazelsama/brunch-material-angular">Brunch Material Angular</a></td>
+    <td><code>gh:kazelsama/brunch-material-angular</code></td>
+    <td>Angular, Compass, SCSS, jQuery</td>
+    <td>A small skeleton for webapps, build with Material Angular.</td>
+  </tr>
 </table>
