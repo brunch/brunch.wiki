@@ -579,6 +579,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Simple skeleton without any frameworks on Express+Socket.IO+Jade+CoffeScript and scaffolt for express</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/johdirr/brunch-express-skeleton">Brunch Express</a></td>
+    <td><code>gh:johdirr/brunch-express-skeleton</code></td>
+    <td>JavaScript, Less, Handlebars, Express</td>
+    <td>Super simple Brunch skeleton build on a Express server.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/gkz/brunch-bare-livescript">Brunch with bare livescript</a></td>
     <td><code>gh:gkz/brunch-bare-livescript</code></td>
     <td>LiveScript, Less</td>
