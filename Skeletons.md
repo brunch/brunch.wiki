@@ -533,6 +533,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>An angular setup with Sass</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/row1/brunch-materialistic-arrogantular/">Brunch Materialistic and Arrogantular</a></td>
+    <td><code>gh:row1/brunch-materialistic-arrogantular</code></td>
+    <td>AngularJS, Angular Material, SASS, UI-Router</td>
+    <td>AngularJS skeleton using Google Material Design and following John Papa's AngularJS style guide.</td>
+  </tr>
+  <tr>
     <th id="knockout" colspan="4">Knockout-based<a name="knockout"></a></th>
   </tr>
   <tr>
