@@ -560,7 +560,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
   <tr>
     <td><a href="https://github.com/kursion/brunch-skeleton-lacr">Brunch Skeleton LARC</a></td>
     <td><code>gh:kursion/brunch-skeleton-larc</code></td>
-    <td><strong>L</strong>ESS, <strong>F</strong>ont-Awesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
+    <td><strong>L</strong>ESS, Font-<strong>A</strong>wesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
     <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
   </tr>
   <tr>
