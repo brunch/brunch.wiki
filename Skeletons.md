@@ -680,4 +680,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Angular, Compass, SCSS, jQuery</td>
     <td>A small skeleton for webapps, build with Material Angular.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/ryansobol/brunch-with-react">Brunch with React</a></td>
+    <td><code>gh:ryansobol/brunch-with-react</code></td>
+    <td>React, Babel</td>
+    <td>Skeleton for creating a new brunch project with React.</td>
+  </tr>
 </table>
