@@ -15,6 +15,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
 * [SpineJS-based](#spine)
 * [AngularJS-based](#angular)
 * [KnockoutJS-based](#knockout)
+* [React-based](#react)
 * [Mobile-based](#html5-mobile)
 * [Bare](#bare) (no libs / frameworks)
 
@@ -548,6 +549,21 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Code with knockout, autoreload in browser, Karma to autowatch your app-files and re-run tests with code-coverage. HTML5-Boilerplate. Up-to-date with latest brunch (as of 26th Feb 2014)</td>
   </tr>
   <tr>
+    <th id="knockout" colspan="4">React-based<a name="react"></a></th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ryansobol/brunch-with-react">Brunch with React</a></td>
+    <td><code>gh:ryansobol/brunch-with-react</code></td>
+    <td>React, Babel</td>
+    <td>Skeleton for creating a new brunch project with React.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kursion/brunch-skeleton-lacr">Brunch Skeleton LARC</a></td>
+    <td><code>gh:kursion/brunch-skeleton-larc</code></td>
+    <td><strong>L</strong>ESS, <strong>F</strong>ont-Awesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
+    <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
+  </tr>
+  <tr>
     <th id="html5-mobile" colspan="4">Mobile-based<a name="html5-mobile"></a></th>
   </tr>
   <tr>
@@ -669,21 +685,9 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>A skeleton for <a href="http://koken.me/">Koken</a> plugin development.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/kursion/brunch-skeleton-lacr">Brunch Skeleton LARC</a></td>
-    <td><code>gh:kursion/brunch-skeleton-larc</code></td>
-    <td><strong>L</strong>ESS, <strong>F</strong>ont-Awesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
-    <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/kazelsama/brunch-material-angular">Brunch Material Angular</a></td>
     <td><code>gh:kazelsama/brunch-material-angular</code></td>
     <td>Angular, Compass, SCSS, jQuery</td>
     <td>A small skeleton for webapps, build with Material Angular.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/ryansobol/brunch-with-react">Brunch with React</a></td>
-    <td><code>gh:ryansobol/brunch-with-react</code></td>
-    <td>React, Babel</td>
-    <td>Skeleton for creating a new brunch project with React.</td>
   </tr>
 </table>
