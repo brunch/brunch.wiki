@@ -690,4 +690,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Angular, Compass, SCSS, jQuery</td>
     <td>A small skeleton for webapps, build with Material Angular.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/dommmel/brunch-with-sass-typogrid">Brunch with Sass Typogrid</a></td>
+    <td><code>gh:dommmel/brunch-with-sass-typogrid</code></td>
+    <td>SASS</td>
+    <td>HTML Skeleton with sassy typography and responsive grid using susy, modular-scale, breakpoint.</td>
+  </tr>
 </table>
