@@ -679,6 +679,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Bootstrap 3, jQuery, LESS</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/djKianoosh/brunch-skirt-steak">Brunch with Skirt Steak</a></td>
+    <td><code>gh:djKianoosh/brunch-skirt-steak</code></td>
+    <td>JavaScript, LESS, Bootstrap 3, Lodash</td>
+    <td>Bootstrap 3, jQuery, LESS, Lodash</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/oddpixel/brunch-buttered-koken">Brunch with Buttered Koken</a></td>
     <td><code>gh:oddpixel/brunch-buttered-koken</code></td>
     <td>JavaScript, LESS</td>
