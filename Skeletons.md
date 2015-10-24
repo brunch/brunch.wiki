@@ -15,6 +15,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
 * [SpineJS-based](#spine)
 * [AngularJS-based](#angular)
 * [KnockoutJS-based](#knockout)
+* [ThreeJS-based](#three)
 * [React-based](#react)
 * [Mobile-based](#html5-mobile)
 * [Bare](#bare) (no libs / frameworks)
@@ -562,6 +563,15 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td><code>gh:kursion/brunch-skeleton-larc</code></td>
     <td><strong>L</strong>ESS, Font-<strong>A</strong>wesome, <strong>C</strong>offeeScript and <strong>R</strong>eactJS</td>
     <td>A skeleton for fast development with CoffeeScript and ReactJS mainly.</td>
+  </tr>
+  <tr>
+    <th id="three" colspan="4">ThreeJS-based<a name="three"></a></th>
+  </tr>
+  <tr>
+    <td><a href=https://github.com/Jeremboo/brunch-threejs-es6">Brunch ThreeJS ES6</a></td>
+    <td><code>gh:Jeremboo/brunch-threejs-es6</code></td>
+    <td>ThreeJS, WAGNER, ES6, JavaScript</td>
+    <td>Brunch skeleton for beginning a three.js project in ES6.</td>
   </tr>
   <tr>
     <th id="html5-mobile" colspan="4">Mobile-based<a name="html5-mobile"></a></th>
