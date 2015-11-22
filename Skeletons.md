@@ -568,7 +568,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th id="three" colspan="4">ThreeJS-based<a name="three"></a></th>
   </tr>
   <tr>
-    <td><a href=https://github.com/Jeremboo/brunch-threejs-es6">Brunch ThreeJS ES6</a></td>
+    <td><a href="https://github.com/Jeremboo/brunch-threejs-es6">Brunch ThreeJS ES6</a></td>
     <td><code>gh:Jeremboo/brunch-threejs-es6</code></td>
     <td>ThreeJS, WAGNER, ES6, JavaScript</td>
     <td>Brunch skeleton for beginning a three.js project in ES6.</td>
