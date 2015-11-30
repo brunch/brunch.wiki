@@ -713,6 +713,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>HTML Skeleton with sassy typography and responsive grid using susy, modular-scale, breakpoint.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/bassjobsen/brunch-bootstrap4">Brunch with Bootstrap 4</a></td>
+    <td><code>gh:bassjobsen/brunch-bootstrap4</code></td>
+    <td>Bootstrap 4</td>
+    <td>HTML Skeleton with Bootstrap 4.</td>
+  </tr>
+  <tr>
     <td><a href="https://gothamjs.io/">Gotham</a></td>
     <td><code>gh:gotham/framework</code></td>
     <td>Gotham, Coffeescript, Eco templates</td>
