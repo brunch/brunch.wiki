@@ -721,7 +721,7 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
   <tr>
     <td><a href="https://github.com/bassjobsen/brunch-foundation6">Brunch with Foundation 6</a></td>
     <td><code>gh:bassjobsen/brunch-foundation6</code></td>
-    <td>Bootstrap 4</td>
+    <td>Foundation 6</td>
     <td>HTML Skeleton with Foundation 6.</td>
   </tr>
   <tr>
