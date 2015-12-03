@@ -719,6 +719,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>HTML Skeleton with Bootstrap 4.</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/bassjobsen/brunch-foundation6">Brunch with Foundation 6</a></td>
+    <td><code>gh:bassjobsen/brunch-foundation6</code></td>
+    <td>Bootstrap 4</td>
+    <td>HTML Skeleton with Foundation 6.</td>
+  </tr>
+  <tr>
     <td><a href="https://gothamjs.io/">Gotham</a></td>
     <td><code>gh:gotham/framework</code></td>
     <td>Gotham, Coffeescript, Eco templates</td>
