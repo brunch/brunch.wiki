@@ -140,6 +140,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Bootstrap, Backbone, Marionette, Handlebars, jQuery, LESS</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/denar90/marionette-es6-brunch">Brunch Barclays Premier League table</a></td>
+    <td><code>gh:denar90/marionette-es6-brunch</code></td>
+    <td>JavaScript, Stylus, Handlebars</td>
+    <td>Bootstrap, Backbone, Marionette, Handlebars, jQuery, ES2015, ES6</td>
+  </tr>
+  <tr>
     <th id="backbone-plain" colspan="4">Plain backbone.js-based<a name="backbone-plain"></a></th>
   </tr>
   <tr>
