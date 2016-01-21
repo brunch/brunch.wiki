@@ -736,4 +736,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>Gotham, Coffeescript, Eco templates</td>
     <td>A simple coffeescript framework built on the top of brunch.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/junior-ales/kickstart-brunch">Kickstart Brunch</a></td>
+    <td><code>gh:junior-ales/kickstart-brunch</code></td>
+    <td>JavaScript, SASS, Eslint, Jasmine</td>
+    <td>A simple framework with a directory structure with bare minimum to kickstart your JS project with some best practices in place.</td>
+  </tr>
 </table>
