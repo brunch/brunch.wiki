@@ -742,4 +742,10 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <td>JavaScript, SASS, Eslint, Jasmine</td>
     <td>A simple framework with a directory structure with bare minimum to kickstart your JS project with some best practices in place.</td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/makenew/tasty-brunch">Tasty Brunch</a></td>
+    <td><code>gh:makenew/tasty-brunch</code></td>
+    <td>JavaScript (Babel, Standard, UglifyJS), Sass (Sass Lint), Dev extras.</td>
+    <td>Minimal &amp; unopinionated. Tasty dev pipeline. Extra-tasty boilerplate.</td>
+  </tr>
 </table>
