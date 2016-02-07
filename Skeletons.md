@@ -592,6 +592,12 @@ Take a look at http://brunch.io/skeletons.html for this list ordered by stars on
     <th id="bare" colspan="4">Bare (no libs / frameworks)<a name="bare"></a></th>
   </tr>
   <tr>
+    <td><a href="https://github.com/makenew/deck-bespoke.js">Bespoke Brunch</a></td>
+    <td><code>gh:makenew/deck-bespoke.js</code></td>
+    <td>Bespoke.js, JavaScript (Babel, Standard, UglifyJS), Sass (Sass Lint), Smarter boilerplate.</td>
+    <td>Make your next talk in Bespoke.js. Instant-feedback dev pipeline. GitHub pages deploy.</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/noahdecoco/brunch-in-snazzy-underpants">Brunch-in-Snazzy-Underpants</a></td>
     <td><code>gh:noahdecoco/brunch-in-snazzy-underpants</code></td>
     <td>—</td>
