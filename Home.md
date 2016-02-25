@@ -1,5 +1,5 @@
-* List of brunch [plugins](https://github.com/brunch/brunch/wiki/Plugins) - coffeescript, sass, jade and much more
-* Ready-to-use [skeletons](https://github.com/brunch/brunch/wiki/Skeletons) for your app
+* List of brunch [plugins](http://brunch.io/plugins.html) - coffeescript, sass, jade and much more
+* Ready-to-use [skeletons](http://brunch.io/skeletons.html) for your app
 
 ### Articles / tutorials
 * [Build a Backbone/Brunch/Chaplin Backend With Python Flask and MongoDB](http://thomassileo.com/blog/2012/09/10/build-a-backbone-slash-brunch-slash-chaplin-backend-with-python-flask-and-mongodb/)
